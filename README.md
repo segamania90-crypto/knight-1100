@@ -15,7 +15,7 @@
 - ❤️ Жүректерді жинап өмірді қалпына келтіру
 - 💀 Скелет тигенде -25 HP зиян
 - 🕳️ Шұңқырға түссең — өлесің
-- 🎨 5 түрлі рыцарь скині
+  
 
 ### 🎮 Басқару
 | Батырма | Әрекет |
@@ -47,7 +47,7 @@ git clone https://github.com/segamania90-crypto/knight-1100.git
 - ❤️ Подбирай сердечки для восстановления здоровья
 - 💀 Скелет при касании наносит -25 HP
 - 🕳️ Упадёшь в яму — погибаешь
-- 🎨 5 скинов рыцаря на выбор
+
 
 ### 🎮 Управление
 | Клавиша | Действие |
@@ -79,7 +79,7 @@ git clone https://github.com/segamania90-crypto/knight-1100.git
 - ❤️ Pick up hearts to restore health
 - 💀 Skeletons deal -25 HP on contact
 - 🕳️ Fall into a pit — instant death
-- 🎨 5 knight skins to choose from
+
 
 ### 🎮 Controls
 | Key | Action |
