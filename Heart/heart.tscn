@@ -1,0 +1,77 @@
+[gd_scene load_steps=12 format=3 uid="uid://dg55d01wnpg84"]
+
+[ext_resource type="Texture2D" uid="uid://b1qibp58thtbh" path="res://Heart/heart anim/Hearts.png" id="1_cixvg"]
+[ext_resource type="Script" uid="uid://cry3h4jiv6egb" path="res://Heart/heart.gd" id="1_hix6h"]
+[ext_resource type="AudioStream" uid="uid://dfdtiq2wxlnes" path="res://audio/heart sound/manly-voice-quotsuperquot-295403.mp3" id="3_ddy8n"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_u16nx"]
+radius = 3.7322583
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_7p8dj"]
+atlas = ExtResource("1_cixvg")
+region = Rect2(0, 48, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_pembh"]
+atlas = ExtResource("1_cixvg")
+region = Rect2(16, 48, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_bjxl8"]
+atlas = ExtResource("1_cixvg")
+region = Rect2(32, 48, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_7j81i"]
+atlas = ExtResource("1_cixvg")
+region = Rect2(48, 48, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_lk003"]
+atlas = ExtResource("1_cixvg")
+region = Rect2(64, 48, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_123q1"]
+atlas = ExtResource("1_cixvg")
+region = Rect2(80, 48, 16, 16)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_qq1kb"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_7p8dj")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_pembh")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_bjxl8")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_7j81i")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_lk003")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_123q1")
+}],
+"loop": true,
+"name": &"default",
+"speed": 6.0
+}]
+
+[node name="Heart" type="Area2D"]
+script = ExtResource("1_hix6h")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+position = Vector2(139, 61.999996)
+scale = Vector2(7.9375, 6.5625)
+shape = SubResource("CircleShape2D_u16nx")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="."]
+position = Vector2(136, 63.999992)
+scale = Vector2(2.1875, 1.7499998)
+sprite_frames = SubResource("SpriteFrames_qq1kb")
+autoplay = "default"
+frame_progress = 0.20095937
+
+[node name="Heart Sound" type="AudioStreamPlayer2D" parent="."]
+stream = ExtResource("3_ddy8n")
+volume_db = -5.0

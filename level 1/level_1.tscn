@@ -1,0 +1,884 @@
+[gd_scene load_steps=19 format=3 uid="uid://bxwv5npkjaxdj"]
+
+[ext_resource type="Script" uid="uid://c06ylo3gpc040" path="res://level 1/level_1.gd" id="1_sot8a"]
+[ext_resource type="PackedScene" uid="uid://cg7l7p81bvd6v" path="res://Gold/gold.tscn" id="2_44k33"]
+[ext_resource type="PackedScene" uid="uid://dc3qkpjjv7egn" path="res://player/Player.tscn" id="5_785bf"]
+[ext_resource type="PackedScene" uid="uid://cxh8lkfv2t7nm" path="res://mobs/skeleton/skeleton.tscn" id="6_4ib61"]
+[ext_resource type="Script" uid="uid://bgea10x6a2bcw" path="res://level 1/tile_map.gd" id="6_440yu"]
+[ext_resource type="Texture2D" uid="uid://carfi31v5ccur" path="res://tilemap/Tiles.png" id="6_oi8p1"]
+[ext_resource type="Script" uid="uid://bb25tdtric5c3" path="res://level 1/death_zone.gd" id="10_785bf"]
+[ext_resource type="PackedScene" uid="uid://dg55d01wnpg84" path="res://Heart/heart.tscn" id="11_4ib61"]
+[ext_resource type="PackedScene" uid="uid://bev2t4snyreeu" path="res://bg-1/BG_2.tscn" id="11_k3014"]
+[ext_resource type="FontFile" uid="uid://baojb6j4r1smi" path="res://fonts/Zyzol-Shadow.otf" id="11_q6xpj"]
+[ext_resource type="PackedScene" uid="uid://r8q50ba3lh0s" path="res://buttons.tscn" id="13_k3014"]
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_440yu"]
+texture = ExtResource("6_oi8p1")
+2:1/0 = 0
+2:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+3:1/0 = 0
+3:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+4:1/0 = 0
+4:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+5:1/0 = 0
+5:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+6:1/0 = 0
+6:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+7:1/0 = 0
+7:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+8:1/0 = 0
+8:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+9:1/0 = 0
+9:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+10:1/0 = 0
+10:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+11:1/0 = 0
+11:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+12:1/0 = 0
+12:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+13:1/0 = 0
+13:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+2:2/0 = 0
+2:2/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+3:2/0 = 0
+3:2/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+4:2/0 = 0
+4:2/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+5:2/0 = 0
+5:2/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+6:2/0 = 0
+6:2/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+7:2/0 = 0
+7:2/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+8:2/0 = 0
+8:2/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+9:2/0 = 0
+9:2/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+10:2/0 = 0
+10:2/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+11:2/0 = 0
+11:2/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+12:2/0 = 0
+12:2/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+13:2/0 = 0
+13:2/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+16:2/0 = 0
+16:2/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+17:2/0 = 0
+17:2/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+2:3/0 = 0
+2:3/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+3:3/0 = 0
+3:3/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+4:3/0 = 0
+4:3/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+5:3/0 = 0
+5:3/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+6:3/0 = 0
+6:3/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+7:3/0 = 0
+7:3/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+8:3/0 = 0
+8:3/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+9:3/0 = 0
+9:3/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+10:3/0 = 0
+10:3/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+11:3/0 = 0
+11:3/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+12:3/0 = 0
+12:3/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+13:3/0 = 0
+13:3/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+14:3/0 = 0
+14:3/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+15:3/0 = 0
+15:3/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+16:3/0 = 0
+16:3/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+17:3/0 = 0
+17:3/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+2:4/0 = 0
+2:4/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+3:4/0 = 0
+3:4/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+4:4/0 = 0
+4:4/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+5:4/0 = 0
+5:4/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+6:4/0 = 0
+6:4/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+7:4/0 = 0
+7:4/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+14:4/0 = 0
+14:4/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+15:4/0 = 0
+15:4/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+16:4/0 = 0
+16:4/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+17:4/0 = 0
+17:4/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+0:5/0 = 0
+0:5/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+1:5/0 = 0
+1:5/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+2:5/0 = 0
+2:5/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+3:5/0 = 0
+3:5/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+4:5/0 = 0
+4:5/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+5:5/0 = 0
+5:5/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+6:5/0 = 0
+6:5/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+7:5/0 = 0
+7:5/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+8:5/0 = 0
+8:5/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+9:5/0 = 0
+9:5/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+10:5/0 = 0
+10:5/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+11:5/0 = 0
+11:5/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+12:5/0 = 0
+12:5/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+13:5/0 = 0
+13:5/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+14:5/0 = 0
+14:5/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+15:5/0 = 0
+15:5/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+16:5/0 = 0
+16:5/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+17:5/0 = 0
+17:5/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+18:5/0 = 0
+18:5/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+19:5/0 = 0
+19:5/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+0:6/0 = 0
+0:6/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+1:6/0 = 0
+1:6/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+2:6/0 = 0
+2:6/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+3:6/0 = 0
+3:6/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+4:6/0 = 0
+4:6/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+5:6/0 = 0
+5:6/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+6:6/0 = 0
+6:6/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+7:6/0 = 0
+7:6/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+8:6/0 = 0
+8:6/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+9:6/0 = 0
+9:6/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+10:6/0 = 0
+10:6/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+11:6/0 = 0
+11:6/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+12:6/0 = 0
+12:6/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+13:6/0 = 0
+13:6/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+14:6/0 = 0
+14:6/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+15:6/0 = 0
+15:6/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+16:6/0 = 0
+16:6/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+17:6/0 = 0
+17:6/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+18:6/0 = 0
+18:6/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+19:6/0 = 0
+19:6/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+0:7/0 = 0
+0:7/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+1:7/0 = 0
+1:7/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+2:7/0 = 0
+2:7/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+3:7/0 = 0
+3:7/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+4:7/0 = 0
+4:7/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+5:7/0 = 0
+5:7/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+6:7/0 = 0
+6:7/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+7:7/0 = 0
+7:7/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+8:7/0 = 0
+8:7/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+9:7/0 = 0
+9:7/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+10:7/0 = 0
+10:7/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+11:7/0 = 0
+11:7/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+12:7/0 = 0
+12:7/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+13:7/0 = 0
+13:7/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+14:7/0 = 0
+14:7/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+15:7/0 = 0
+15:7/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+16:7/0 = 0
+16:7/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+17:7/0 = 0
+17:7/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+18:7/0 = 0
+18:7/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+19:7/0 = 0
+19:7/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+0:8/0 = 0
+0:8/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+1:8/0 = 0
+1:8/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+2:8/0 = 0
+2:8/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+3:8/0 = 0
+3:8/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+4:8/0 = 0
+4:8/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+5:8/0 = 0
+5:8/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+6:8/0 = 0
+6:8/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+7:8/0 = 0
+7:8/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+8:8/0 = 0
+8:8/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+9:8/0 = 0
+9:8/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+0:9/0 = 0
+0:9/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+1:9/0 = 0
+1:9/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+2:9/0 = 0
+2:9/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+3:9/0 = 0
+3:9/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+4:9/0 = 0
+4:9/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+5:9/0 = 0
+5:9/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+6:9/0 = 0
+6:9/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+7:9/0 = 0
+7:9/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+8:9/0 = 0
+8:9/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+9:9/0 = 0
+9:9/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+12:9/0 = 0
+12:9/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+13:9/0 = 0
+13:9/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+14:9/0 = 0
+14:9/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+15:9/0 = 0
+15:9/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+16:9/0 = 0
+16:9/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+17:9/0 = 0
+17:9/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+0:10/0 = 0
+0:10/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+1:10/0 = 0
+1:10/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+2:10/0 = 0
+2:10/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+3:10/0 = 0
+3:10/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+4:10/0 = 0
+4:10/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+5:10/0 = 0
+5:10/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+6:10/0 = 0
+6:10/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+7:10/0 = 0
+7:10/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+8:10/0 = 0
+8:10/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+9:10/0 = 0
+9:10/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+10:10/0 = 0
+10:10/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+11:10/0 = 0
+11:10/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+12:10/0 = 0
+12:10/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+13:10/0 = 0
+13:10/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+14:10/0 = 0
+14:10/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+15:10/0 = 0
+15:10/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+16:10/0 = 0
+16:10/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+17:10/0 = 0
+17:10/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+18:10/0 = 0
+18:10/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+19:10/0 = 0
+19:10/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+0:11/0 = 0
+0:11/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+1:11/0 = 0
+1:11/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+2:11/0 = 0
+2:11/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+3:11/0 = 0
+3:11/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+4:11/0 = 0
+4:11/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+5:11/0 = 0
+5:11/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+6:11/0 = 0
+6:11/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+7:11/0 = 0
+7:11/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+8:11/0 = 0
+8:11/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+9:11/0 = 0
+9:11/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+10:11/0 = 0
+10:11/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+11:11/0 = 0
+11:11/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+12:11/0 = 0
+12:11/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+13:11/0 = 0
+13:11/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+14:11/0 = 0
+14:11/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+15:11/0 = 0
+15:11/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+16:11/0 = 0
+16:11/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+17:11/0 = 0
+17:11/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+18:11/0 = 0
+18:11/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+19:11/0 = 0
+19:11/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+2:12/0 = 0
+2:12/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+3:12/0 = 0
+3:12/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+4:12/0 = 0
+4:12/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+5:12/0 = 0
+5:12/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+6:12/0 = 0
+6:12/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+7:12/0 = 0
+7:12/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+10:12/0 = 0
+10:12/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+11:12/0 = 0
+11:12/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+12:12/0 = 0
+12:12/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+13:12/0 = 0
+13:12/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+14:12/0 = 0
+14:12/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+15:12/0 = 0
+15:12/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+16:12/0 = 0
+16:12/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+17:12/0 = 0
+17:12/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+18:12/0 = 0
+18:12/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+19:12/0 = 0
+19:12/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+2:13/0 = 0
+2:13/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+3:13/0 = 0
+3:13/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+4:13/0 = 0
+4:13/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+5:13/0 = 0
+5:13/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+6:13/0 = 0
+6:13/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+7:13/0 = 0
+7:13/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+10:13/0 = 0
+10:13/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+11:13/0 = 0
+11:13/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+12:13/0 = 0
+12:13/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+13:13/0 = 0
+13:13/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+14:13/0 = 0
+14:13/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+15:13/0 = 0
+15:13/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+16:13/0 = 0
+16:13/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+17:13/0 = 0
+17:13/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+18:13/0 = 0
+18:13/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+19:13/0 = 0
+19:13/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+14:14/0 = 0
+14:14/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+15:14/0 = 0
+15:14/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+16:14/0 = 0
+16:14/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+17:14/0 = 0
+17:14/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+18:14/0 = 0
+18:14/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+19:14/0 = 0
+19:14/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+0:15/0 = 0
+0:15/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+1:15/0 = 0
+1:15/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+2:15/0 = 0
+2:15/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+3:15/0 = 0
+3:15/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+4:15/0 = 0
+4:15/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+5:15/0 = 0
+5:15/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+6:15/0 = 0
+6:15/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+7:15/0 = 0
+7:15/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+8:15/0 = 0
+8:15/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+9:15/0 = 0
+9:15/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+10:15/0 = 0
+10:15/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+11:15/0 = 0
+11:15/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+14:15/0 = 0
+14:15/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+15:15/0 = 0
+15:15/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+16:15/0 = 0
+16:15/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+17:15/0 = 0
+17:15/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+18:15/0 = 0
+18:15/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+19:15/0 = 0
+19:15/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+0:16/0 = 0
+0:16/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+1:16/0 = 0
+1:16/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+2:16/0 = 0
+2:16/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+3:16/0 = 0
+3:16/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+4:16/0 = 0
+4:16/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+5:16/0 = 0
+5:16/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+6:16/0 = 0
+6:16/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+7:16/0 = 0
+7:16/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+8:16/0 = 0
+8:16/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+9:16/0 = 0
+9:16/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+10:16/0 = 0
+10:16/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+11:16/0 = 0
+11:16/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+12:16/0 = 0
+12:16/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+13:16/0 = 0
+13:16/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+14:16/0 = 0
+14:16/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+15:16/0 = 0
+15:16/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+16:16/0 = 0
+16:16/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+17:16/0 = 0
+17:16/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+18:16/0 = 0
+18:16/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+19:16/0 = 0
+19:16/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+20:16/0 = 0
+20:16/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+21:16/0 = 0
+21:16/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+0:17/0 = 0
+0:17/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+1:17/0 = 0
+1:17/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+2:17/0 = 0
+2:17/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+3:17/0 = 0
+3:17/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+4:17/0 = 0
+4:17/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+5:17/0 = 0
+5:17/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+6:17/0 = 0
+6:17/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+7:17/0 = 0
+7:17/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+8:17/0 = 0
+8:17/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+9:17/0 = 0
+9:17/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+10:17/0 = 0
+10:17/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+11:17/0 = 0
+11:17/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+12:17/0 = 0
+12:17/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+13:17/0 = 0
+13:17/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+14:17/0 = 0
+14:17/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+15:17/0 = 0
+15:17/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+16:17/0 = 0
+16:17/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+17:17/0 = 0
+17:17/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+18:17/0 = 0
+18:17/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+19:17/0 = 0
+19:17/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+20:17/0 = 0
+20:17/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+21:17/0 = 0
+21:17/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+0:18/0 = 0
+0:18/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+1:18/0 = 0
+1:18/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+2:18/0 = 0
+2:18/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+3:18/0 = 0
+3:18/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+10:18/0 = 0
+10:18/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+11:18/0 = 0
+11:18/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+12:18/0 = 0
+12:18/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+13:18/0 = 0
+13:18/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+14:18/0 = 0
+14:18/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+15:18/0 = 0
+15:18/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+16:18/0 = 0
+16:18/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+17:18/0 = 0
+17:18/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+18:18/0 = 0
+18:18/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+19:18/0 = 0
+19:18/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+20:18/0 = 0
+20:18/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+21:18/0 = 0
+21:18/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+0:19/0 = 0
+0:19/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+1:19/0 = 0
+1:19/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+2:19/0 = 0
+2:19/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+3:19/0 = 0
+3:19/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+5:19/0 = 0
+5:19/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+6:19/0 = 0
+6:19/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+7:19/0 = 0
+7:19/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+8:19/0 = 0
+8:19/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+10:19/0 = 0
+10:19/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+11:19/0 = 0
+11:19/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+12:19/0 = 0
+12:19/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+13:19/0 = 0
+13:19/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+14:19/0 = 0
+14:19/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+15:19/0 = 0
+15:19/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+16:19/0 = 0
+16:19/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+17:19/0 = 0
+17:19/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+18:19/0 = 0
+18:19/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+19:19/0 = 0
+19:19/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+20:19/0 = 0
+20:19/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+21:19/0 = 0
+21:19/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+0:20/0 = 0
+0:20/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+1:20/0 = 0
+1:20/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+2:20/0 = 0
+2:20/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+3:20/0 = 0
+3:20/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+4:20/0 = 0
+4:20/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+5:20/0 = 0
+5:20/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+6:20/0 = 0
+6:20/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+7:20/0 = 0
+7:20/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+8:20/0 = 0
+8:20/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+9:20/0 = 0
+9:20/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+10:20/0 = 0
+10:20/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+11:20/0 = 0
+11:20/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+12:20/0 = 0
+12:20/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+13:20/0 = 0
+13:20/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+14:20/0 = 0
+14:20/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+15:20/0 = 0
+15:20/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+16:20/0 = 0
+16:20/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+17:20/0 = 0
+17:20/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+18:20/0 = 0
+18:20/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+19:20/0 = 0
+19:20/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+20:20/0 = 0
+20:20/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+21:20/0 = 0
+21:20/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+0:21/0 = 0
+0:21/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+1:21/0 = 0
+1:21/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+2:21/0 = 0
+2:21/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+3:21/0 = 0
+3:21/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+4:21/0 = 0
+4:21/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+5:21/0 = 0
+5:21/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+6:21/0 = 0
+6:21/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+7:21/0 = 0
+7:21/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+8:21/0 = 0
+8:21/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+9:21/0 = 0
+9:21/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+10:21/0 = 0
+10:21/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+11:21/0 = 0
+11:21/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+12:21/0 = 0
+12:21/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+13:21/0 = 0
+13:21/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+14:21/0 = 0
+14:21/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+15:21/0 = 0
+15:21/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+16:21/0 = 0
+16:21/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+17:21/0 = 0
+17:21/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+18:21/0 = 0
+18:21/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+19:21/0 = 0
+19:21/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+20:21/0 = 0
+20:21/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+21:21/0 = 0
+21:21/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+0:22/0 = 0
+1:22/0 = 0
+2:22/0 = 0
+3:22/0 = 0
+4:22/0 = 0
+9:22/0 = 0
+14:22/0 = 0
+15:22/0 = 0
+16:22/0 = 0
+17:22/0 = 0
+18:22/0 = 0
+19:22/0 = 0
+0:23/0 = 0
+1:23/0 = 0
+2:23/0 = 0
+3:23/0 = 0
+14:23/0 = 0
+15:23/0 = 0
+16:23/0 = 0
+17:23/0 = 0
+18:23/0 = 0
+19:23/0 = 0
+
+[sub_resource type="TileSet" id="TileSet_44k33"]
+physics_layer_0/collision_layer = 1
+sources/0 = SubResource("TileSetAtlasSource_440yu")
+
+[sub_resource type="GDScript" id="GDScript_oi8p1"]
+script/source = "extends Label
+
+
+# Called when the node enters the scene tree for the first time.
+func _ready() -> void:
+	pass # Replace with function body.
+
+
+# Called every frame. 'delta' is the elapsed time since the previous frame.
+func _process(delta: float) -> void:
+	text = \"HP: \" + str($\"../../Player/Player\".health)
+"
+
+[sub_resource type="GDScript" id="GDScript_sot8a"]
+script/source = "extends Label
+
+
+# Called when the node enters the scene tree for the first time.
+func _ready() -> void:
+	pass # Replace with function body.
+
+
+# Called every frame. 'delta' is the elapsed time since the previous frame.
+func _process(delta: float) -> void:
+	text = \"GOLD: \" + str($\"../../Player/Player\".gold)
+"
+
+[sub_resource type="GDScript" id="GDScript_440yu"]
+script/source = "extends Node2D
+
+var gold  = preload(\"res://Gold/gold.tscn\")
+
+func _on_timer_timeout() -> void:
+	var goldTemp = gold.instantiate()
+	var rng = RandomNumberGenerator.new()
+	var randint = randi_range(50, 1100)
+	goldTemp.position = Vector2 (randint,560)
+	add_child(goldTemp)
+"
+
+[sub_resource type="WorldBoundaryShape2D" id="WorldBoundaryShape2D_440yu"]
+normal = Vector2(1, 0)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_4ib61"]
+size = Vector2(5994, 74)
+
+[node name="Level 1" type="Node2D"]
+script = ExtResource("1_sot8a")
+heart_scene = ExtResource("11_4ib61")
+coin_scene = ExtResource("2_44k33")
+
+[node name="Heart" parent="." instance=ExtResource("11_4ib61")]
+position = Vector2(962, 430)
+
+[node name="TileMap" type="TileMap" parent="."]
+tile_set = SubResource("TileSet_44k33")
+format = 2
+layer_0/tile_data = PackedInt32Array(2228204, 655360, 5, 2293740, 655360, 6, 2359276, 655360, 7, 2228205, 720896, 5, 2293741, 720896, 6, 2359277, 720896, 7, 2228206, 786432, 5, 2293742, 786432, 6, 2359278, 786432, 7, 2228207, 851968, 5, 2293743, 851968, 6, 2359279, 851968, 7, 2424812, 851968, 12, 2424813, 917504, 12, 2424814, 983040, 12, 2424815, 851968, 12, 2228208, 655360, 5, 2293744, 655360, 6, 2359280, 655360, 7, 2228209, 720896, 5, 2293745, 720896, 6, 2359281, 720896, 7, 2228210, 786432, 5, 2293746, 786432, 6, 2359282, 786432, 7, 2228211, 851968, 5, 2293747, 851968, 6, 2359283, 851968, 7, 2424816, 917504, 12, 2424817, 983040, 12, 2424818, 851968, 12, 2424819, 917504, 12, 2228212, 655360, 5, 2293748, 655360, 6, 2359284, 655360, 7, 2228213, 720896, 5, 2293749, 720896, 6, 2359285, 720896, 7, 2228214, 786432, 5, 2293750, 786432, 6, 2359286, 786432, 7, 2228215, 851968, 5, 2293751, 851968, 6, 2359287, 851968, 7, 2424820, 983040, 12, 2424821, 851968, 12, 2424822, 917504, 12, 2424823, 851968, 12, 2228216, 655360, 5, 2293752, 655360, 6, 2359288, 655360, 7, 2228217, 720896, 5, 2293753, 720896, 6, 2359289, 720896, 7, 2228218, 786432, 5, 2293754, 786432, 6, 2359290, 786432, 7, 2228219, 851968, 5, 2293755, 851968, 6, 2359291, 851968, 7, 2424824, 917504, 12, 2424825, 983040, 12, 2424826, 851968, 12, 2424827, 917504, 12, 2228220, 655360, 5, 2293756, 655360, 6, 2359292, 655360, 7, 2228221, 720896, 5, 2293757, 720896, 6, 2359293, 720896, 7, 2228222, 786432, 5, 2293758, 786432, 6, 2359294, 786432, 7, 2228223, 851968, 5, 2293759, 851968, 6, 2359295, 851968, 7, 2424828, 983040, 12, 2424829, 851968, 12, 2424830, 917504, 12, 2424831, 983040, 12, 2162688, 655360, 5, 2228224, 655360, 6, 2293760, 655360, 7, 2162689, 720896, 5, 2228225, 720896, 6, 2293761, 720896, 7, 2162690, 786432, 5, 2228226, 786432, 6, 2293762, 786432, 7, 2162691, 851968, 5, 2228227, 851968, 6, 2293763, 851968, 7, 2359296, 851968, 12, 2359297, 917504, 12, 2359298, 983040, 12, 2359299, 851968, 12, 2162692, 655360, 5, 2228228, 655360, 6, 2293764, 655360, 7, 2162693, 720896, 5, 2228229, 720896, 6, 2293765, 720896, 7, 2162694, 786432, 5, 2228230, 786432, 6, 2293766, 786432, 7, 2162695, 851968, 5, 2228231, 851968, 6, 2293767, 851968, 7, 2359300, 851968, 12, 2359301, 917504, 12, 2359302, 983040, 12, 2359303, 851968, 12, 2162696, 655360, 5, 2228232, 655360, 6, 2293768, 655360, 7, 2162697, 720896, 5, 2228233, 720896, 6, 2293769, 720896, 7, 2162698, 786432, 5, 2228234, 786432, 6, 2293770, 786432, 7, 2162699, 851968, 5, 2228235, 851968, 6, 2293771, 851968, 7, 2359304, 917504, 12, 2359305, 983040, 12, 2359306, 851968, 12, 2359307, 917504, 12, 2162700, 655360, 5, 2228236, 655360, 6, 2293772, 655360, 7, 2162701, 720896, 5, 2228237, 720896, 6, 2293773, 720896, 7, 2162702, 786432, 5, 2228238, 786432, 6, 2293774, 786432, 7, 2162703, 851968, 5, 2228239, 851968, 6, 2293775, 851968, 7, 2359308, 983040, 12, 2359309, 851968, 12, 2359310, 917504, 12, 2359311, 983040, 12, 2162704, 655360, 5, 2228240, 655360, 6, 2293776, 655360, 7, 2162705, 720896, 5, 2228241, 720896, 6, 2293777, 720896, 7, 2162706, 786432, 5, 2228242, 786432, 6, 2293778, 786432, 7, 2162707, 851968, 5, 2228243, 851968, 6, 2293779, 851968, 7, 2359312, 851968, 12, 2359313, 917504, 12, 2359314, 983040, 12, 2359315, 851968, 12, 2162708, 655360, 5, 2228244, 655360, 6, 2293780, 655360, 7, 2162709, 720896, 5, 2228245, 720896, 6, 2293781, 720896, 7, 2162710, 786432, 5, 2228246, 786432, 6, 2293782, 786432, 7, 2162711, 851968, 5, 2228247, 851968, 6, 2293783, 851968, 7, 2359316, 917504, 12, 2359317, 983040, 12, 2359318, 851968, 12, 2359319, 917504, 12, 2162712, 655360, 5, 2228248, 655360, 6, 2293784, 655360, 7, 2162713, 720896, 5, 2228249, 720896, 6, 2293785, 720896, 7, 2162714, 786432, 5, 2228250, 786432, 6, 2293786, 786432, 7, 2162715, 851968, 5, 2228251, 851968, 6, 2293787, 851968, 7, 2359320, 983040, 12, 2359321, 851968, 12, 2359322, 917504, 12, 2359323, 983040, 12, 2162716, 655360, 5, 2228252, 655360, 6, 2293788, 655360, 7, 2162717, 720896, 5, 2228253, 720896, 6, 2293789, 720896, 7, 2162718, 786432, 5, 2228254, 786432, 6, 2293790, 786432, 7, 2162719, 851968, 5, 2228255, 851968, 6, 2293791, 851968, 7, 2359324, 851968, 12, 2359325, 917504, 12, 2359326, 983040, 12, 2359327, 851968, 12, 2162720, 655360, 5, 2228256, 655360, 6, 2293792, 655360, 7, 2162721, 720896, 5, 2228257, 720896, 6, 2293793, 720896, 7, 2162722, 786432, 5, 2228258, 786432, 6, 2293794, 786432, 7, 2162723, 851968, 5, 2228259, 851968, 6, 2293795, 851968, 7, 2359328, 917504, 12, 2359329, 983040, 12, 2359330, 851968, 12, 2359331, 917504, 12, 2162724, 655360, 5, 2228260, 655360, 6, 2293796, 655360, 7, 2162725, 720896, 5, 2228261, 720896, 6, 2293797, 720896, 7, 2162726, 786432, 5, 2228262, 786432, 6, 2293798, 786432, 7, 2162727, 851968, 5, 2228263, 851968, 6, 2293799, 851968, 7, 2359332, 983040, 12, 2359333, 851968, 12, 2359334, 917504, 12, 2359335, 983040, 12, 2162728, 655360, 5, 2228264, 655360, 6, 2293800, 655360, 7, 2359336, 851968, 12, 2162734, 524288, 1, 2228270, 524288, 2, 2293806, 524288, 3, 2162735, 589824, 1, 2228271, 589824, 2, 2293807, 589824, 3, 2162736, 655360, 1, 2228272, 655360, 2, 2293808, 655360, 3, 2162737, 720896, 1, 2228273, 720896, 2, 2293809, 720896, 3, 2162738, 786432, 1, 2228274, 786432, 2, 2293810, 786432, 3, 2162739, 851968, 1, 2228275, 851968, 2, 2293811, 851968, 3, 2162740, 524288, 1, 2228276, 524288, 2, 2293812, 524288, 3, 2162741, 589824, 1, 2228277, 589824, 2, 2293813, 589824, 3, 2162742, 655360, 1, 2228278, 655360, 2, 2293814, 655360, 3, 2162743, 720896, 1, 2228279, 720896, 2, 2293815, 720896, 3, 2162744, 786432, 1, 2228280, 786432, 2, 2293816, 786432, 3, 2162745, 851968, 1, 2228281, 851968, 2, 2293817, 851968, 3, 2162746, 524288, 1, 2228282, 524288, 2, 2293818, 524288, 3, 2162747, 589824, 1, 2228283, 589824, 2, 2293819, 589824, 3, 2162748, 655360, 1, 2228284, 655360, 2, 2293820, 655360, 3, 2162749, 720896, 1, 2228285, 720896, 2, 2293821, 720896, 3, 2162750, 786432, 1, 2228286, 786432, 2, 2293822, 786432, 3, 2162751, 851968, 1, 2228287, 851968, 2, 2293823, 851968, 3, 2162752, 524288, 1, 2228288, 524288, 2, 2293824, 524288, 3, 2162753, 589824, 1, 2228289, 589824, 2, 2293825, 589824, 3, 2162754, 655360, 1, 2228290, 655360, 2, 2293826, 655360, 3, 2162755, 720896, 1, 2228291, 720896, 2, 2293827, 720896, 3, 2162756, 786432, 1, 2228292, 786432, 2, 2293828, 786432, 3, 2162757, 851968, 1, 2228293, 851968, 2, 2293829, 851968, 3, 2162758, 524288, 1, 2228294, 524288, 2, 2293830, 524288, 3, 2162759, 589824, 1, 2228295, 589824, 2, 2293831, 589824, 3, 2162760, 655360, 1, 2228296, 655360, 2, 2293832, 655360, 3, 2162761, 720896, 1, 2228297, 720896, 2, 2293833, 720896, 3, 2162762, 786432, 1, 2228298, 786432, 2, 2293834, 786432, 3, 2162763, 851968, 1, 2228299, 851968, 2, 2293835, 851968, 3, 2162764, 524288, 1, 2228300, 524288, 2, 2293836, 524288, 3, 2162765, 589824, 1, 2228301, 589824, 2, 2293837, 589824, 3, 2162766, 655360, 1, 2228302, 655360, 2, 2293838, 655360, 3, 2162767, 720896, 1, 2228303, 720896, 2, 2293839, 720896, 3, 2162768, 786432, 1, 2228304, 786432, 2, 2293840, 786432, 3, 2162769, 851968, 1, 2228305, 851968, 2, 2293841, 851968, 3, 2162770, 524288, 1, 2228306, 524288, 2, 2293842, 524288, 3, 2162771, 589824, 1, 2228307, 589824, 2, 2293843, 589824, 3, 2162772, 655360, 1, 2228308, 655360, 2, 2293844, 655360, 3, 2162773, 720896, 1, 2228309, 720896, 2, 2293845, 720896, 3, 2162774, 786432, 1, 2228310, 786432, 2, 2293846, 786432, 3, 2162775, 851968, 1, 2228311, 851968, 2, 2293847, 851968, 3, 2162776, 524288, 1, 2228312, 524288, 2, 2293848, 524288, 3, 2162777, 589824, 1, 2228313, 589824, 2, 2293849, 589824, 3, 2162778, 655360, 1, 2228314, 655360, 2, 2293850, 655360, 3, 2162779, 720896, 1, 2228315, 720896, 2, 2293851, 720896, 3, 2162780, 786432, 1, 2228316, 786432, 2, 2293852, 786432, 3, 2162781, 851968, 1, 2228317, 851968, 2, 2293853, 851968, 3, 2162782, 524288, 1, 2228318, 524288, 2, 2293854, 524288, 3, 2162783, 589824, 1, 2228319, 589824, 2, 2293855, 589824, 3, 2162784, 655360, 1, 2228320, 655360, 2, 2293856, 655360, 3, 2162785, 720896, 1, 2228321, 720896, 2, 2293857, 720896, 3, 2162786, 786432, 1, 2228322, 786432, 2, 2293858, 786432, 3, 2162787, 851968, 1, 2228323, 851968, 2, 2293859, 851968, 3, 2162788, 524288, 1, 2228324, 524288, 2, 2293860, 524288, 3, 2162789, 589824, 1, 2228325, 589824, 2, 2293861, 589824, 3, 2162790, 655360, 1, 2228326, 655360, 2, 2293862, 655360, 3, 2162791, 720896, 1, 2228327, 720896, 2, 2293863, 720896, 3, 2162792, 786432, 1, 2228328, 786432, 2, 2293864, 786432, 3, 2162793, 851968, 1, 2228329, 851968, 2, 2293865, 851968, 3, 2162794, 524288, 1, 2228330, 524288, 2, 2293866, 524288, 3, 2162795, 589824, 1, 2228331, 589824, 2, 2293867, 589824, 3, 2162796, 655360, 1, 2228332, 655360, 2, 2293868, 655360, 3, 2162797, 720896, 1, 2228333, 720896, 2, 2293869, 720896, 3, 2162798, 786432, 1, 2228334, 786432, 2, 2293870, 786432, 3, 2162799, 851968, 1, 2228335, 851968, 2, 2293871, 851968, 3, 2162800, 524288, 1, 2228336, 524288, 2, 2293872, 524288, 3, 2162801, 589824, 1, 2228337, 589824, 2, 2293873, 589824, 3, 2162802, 655360, 1, 2228338, 655360, 2, 2293874, 655360, 3, 2162803, 720896, 1, 2228339, 720896, 2, 2293875, 720896, 3, 2162804, 786432, 1, 2228340, 786432, 2, 2293876, 786432, 3, 2162805, 851968, 1, 2228341, 851968, 2, 2293877, 851968, 3, 2162806, 524288, 1, 2228342, 524288, 2, 2293878, 524288, 3, 2162807, 589824, 1, 2228343, 589824, 2, 2293879, 589824, 3, 2162808, 655360, 1, 2228344, 655360, 2, 2293880, 655360, 3, 2162809, 720896, 1, 2228345, 720896, 2, 2293881, 720896, 3, 2162810, 786432, 1, 2228346, 786432, 2, 2293882, 786432, 3, 2162811, 851968, 1, 2228347, 851968, 2, 2293883, 851968, 3, 2162812, 524288, 1, 2228348, 524288, 2, 2293884, 524288, 3, 2162813, 589824, 1, 2228349, 589824, 2, 2293885, 589824, 3, 2162814, 655360, 1, 2228350, 655360, 2, 2293886, 655360, 3, 2162815, 720896, 1, 2228351, 720896, 2, 2293887, 720896, 3, 2162816, 786432, 1, 2228352, 786432, 2, 2293888, 786432, 3, 2162817, 851968, 1, 2228353, 851968, 2, 2293889, 851968, 3, 2162818, 524288, 1, 2228354, 524288, 2, 2293890, 524288, 3, 2162819, 589824, 1, 2228355, 589824, 2, 2293891, 589824, 3, 2162820, 655360, 1, 2228356, 655360, 2, 2293892, 655360, 3, 2162821, 720896, 1, 2228357, 720896, 2, 2293893, 720896, 3, 2162822, 786432, 1, 2228358, 786432, 2, 2293894, 786432, 3, 2162823, 851968, 1, 2228359, 851968, 2, 2293895, 851968, 3, 2162824, 524288, 1, 2228360, 524288, 2, 2293896, 524288, 3, 2162825, 589824, 1, 2228361, 589824, 2, 2293897, 589824, 3, 2162826, 655360, 1, 2228362, 655360, 2, 2293898, 655360, 3, 2162827, 720896, 1, 2228363, 720896, 2, 2293899, 720896, 3, 2162828, 786432, 1, 2228364, 786432, 2, 2293900, 786432, 3, 2162829, 851968, 1, 2228365, 851968, 2, 2293901, 851968, 3, 2162830, 655360, 5, 2228366, 655360, 6, 2293902, 655360, 7, 2162831, 720896, 5, 2228367, 720896, 6, 2293903, 720896, 7, 2162832, 786432, 5, 2228368, 786432, 6, 2293904, 786432, 7, 2162833, 851968, 5, 2228369, 851968, 6, 2293905, 851968, 7, 2162834, 655360, 5, 2228370, 655360, 6, 2293906, 655360, 7, 2162835, 720896, 5, 2228371, 720896, 6, 2293907, 720896, 7, 2162836, 786432, 5, 2228372, 786432, 6, 2293908, 786432, 7, 2162837, 851968, 5, 2228373, 851968, 6, 2293909, 851968, 7, 2162838, 655360, 5, 2228374, 655360, 6, 2293910, 655360, 7, 2162839, 720896, 5, 2228375, 720896, 6, 2293911, 720896, 7, 2162840, 786432, 5, 2228376, 786432, 6, 2293912, 786432, 7, 2162841, 851968, 5, 2228377, 851968, 6, 2293913, 851968, 7, 2162842, 655360, 5, 2228378, 655360, 6, 2293914, 655360, 7, 2162843, 1048576, 5, 2228379, 720896, 6, 2293915, 720896, 7, 2162844, 1114112, 5, 2228380, 786432, 6, 2293916, 786432, 7, 2162845, 851968, 5, 2228381, 851968, 6, 2293917, 851968, 7, 2162846, 655360, 5, 2228382, 655360, 6, 2293918, 655360, 7, 2162847, 720896, 5, 2228383, 720896, 6, 2293919, 720896, 7, 2162848, 786432, 5, 2228384, 786432, 6, 2293920, 786432, 7, 2162849, 851968, 5, 2228385, 851968, 6, 2293921, 851968, 7, 2162850, 655360, 5, 2228386, 655360, 6, 2293922, 655360, 7, 2162851, 720896, 5, 2228387, 720896, 6, 2293923, 720896, 7, 2162852, 786432, 5, 2228388, 786432, 6, 2293924, 786432, 7, 2162853, 851968, 5, 2228389, 851968, 6, 2293925, 851968, 7, 2162854, 655360, 5, 2228390, 655360, 6, 2293926, 655360, 7, 2162855, 720896, 5, 2228391, 720896, 6, 2293927, 720896, 7, 2162856, 786432, 5, 2228392, 786432, 6, 2293928, 786432, 7, 2162857, 851968, 5, 2228393, 851968, 6, 2293929, 851968, 7, 2162858, 655360, 5, 2228394, 655360, 6, 2293930, 655360, 7, 2162859, 720896, 5, 2228395, 720896, 6, 2293931, 720896, 7, 2162860, 786432, 5, 2228396, 786432, 6, 2293932, 786432, 7, 2162861, 851968, 5, 2228397, 851968, 6, 2293933, 851968, 7, 2162862, 655360, 5, 2228398, 655360, 6, 2293934, 655360, 7, 2162863, 720896, 5, 2228399, 720896, 6, 2293935, 720896, 7, 2162864, 786432, 5, 2228400, 786432, 6, 2293936, 786432, 7, 2162865, 851968, 5, 2228401, 851968, 6, 2293937, 851968, 7, 2162866, 655360, 5, 2228402, 655360, 6, 2293938, 655360, 7, 2162867, 720896, 5, 2228403, 720896, 6, 2293939, 720896, 7, 2162868, 786432, 5, 2228404, 786432, 6, 2293940, 786432, 7, 2162869, 851968, 5, 2228405, 851968, 6, 2293941, 851968, 7, 2162870, 655360, 5, 2228406, 655360, 6, 2293942, 655360, 7, 2162871, 720896, 5, 2228407, 720896, 6, 2293943, 720896, 7, 2162872, 786432, 5, 2228408, 786432, 6, 2293944, 786432, 7, 2162873, 851968, 5, 2228409, 851968, 6, 2293945, 851968, 7, 2162874, 655360, 5, 2228410, 655360, 6, 2293946, 655360, 7, 2162875, 720896, 5, 2228411, 720896, 6, 2293947, 720896, 7, 2162876, 786432, 5, 2228412, 786432, 6, 2293948, 786432, 7, 2162877, 1048576, 5, 2228413, 851968, 6, 2293949, 851968, 7, 2162878, 1114112, 5, 2228414, 655360, 6, 2293950, 655360, 7, 2162879, 720896, 5, 2228415, 720896, 6, 2293951, 720896, 7, 2162880, 786432, 5, 2228416, 786432, 6, 2293952, 786432, 7, 2162881, 851968, 5, 2228417, 851968, 6, 2293953, 851968, 7, 2162882, 655360, 5, 2228418, 655360, 6, 2293954, 655360, 7, 2162883, 720896, 5, 2228419, 720896, 6, 2293955, 720896, 7, 2162884, 786432, 5, 2228420, 786432, 6, 2293956, 786432, 7, 2162885, 851968, 5, 2228421, 851968, 6, 2293957, 851968, 7, 2162886, 655360, 5, 2228422, 655360, 6, 2293958, 655360, 7, 2162887, 720896, 5, 2228423, 720896, 6, 2293959, 720896, 7, 2162888, 786432, 5, 2228424, 786432, 6, 2293960, 786432, 7, 2162889, 851968, 5, 2228425, 851968, 6, 2293961, 851968, 7, 2162890, 655360, 5, 2228426, 655360, 6, 2293962, 655360, 7, 2162891, 720896, 5, 2228427, 720896, 6, 2293963, 720896, 7, 2162892, 786432, 5, 2228428, 786432, 6, 2293964, 786432, 7, 2162893, 851968, 5, 2228429, 851968, 6, 2293965, 851968, 7, 2162894, 655360, 5, 2228430, 655360, 6, 2293966, 655360, 7, 2162895, 720896, 5, 2228431, 720896, 6, 2293967, 720896, 7, 2162896, 786432, 5, 2228432, 786432, 6, 2293968, 786432, 7, 2162897, 851968, 5, 2228433, 851968, 6, 2293969, 851968, 7, 2162898, 655360, 5, 2228434, 655360, 6, 2293970, 655360, 7, 2162899, 720896, 5, 2228435, 720896, 6, 2293971, 720896, 7, 2162900, 786432, 5, 2228436, 786432, 6, 2293972, 786432, 7, 2162901, 851968, 5, 2228437, 851968, 6, 2293973, 851968, 7, 2162902, 655360, 5, 2228438, 655360, 6, 2293974, 655360, 7, 2162903, 720896, 5, 2228439, 720896, 6, 2293975, 720896, 7, 2162904, 786432, 5, 2228440, 786432, 6, 2293976, 786432, 7, 2162905, 851968, 5, 2228441, 851968, 6, 2293977, 851968, 7, 2162906, 655360, 5, 2228442, 655360, 6, 2293978, 655360, 7, 2162907, 720896, 5, 2228443, 720896, 6, 2293979, 720896, 7, 2162908, 786432, 5, 2228444, 786432, 6, 2293980, 786432, 7, 2162909, 851968, 5, 2228445, 851968, 6, 2293981, 851968, 7, 2162917, 655360, 5, 2228453, 655360, 6, 2293989, 655360, 7, 2162918, 720896, 5, 2228454, 720896, 6, 2293990, 720896, 7, 2162919, 786432, 5, 2228455, 786432, 6, 2293991, 786432, 7, 2162920, 851968, 5, 2228456, 851968, 6, 2293992, 851968, 7, 2162921, 655360, 5, 2228457, 655360, 6, 2293993, 655360, 7, 2162922, 720896, 5, 2228458, 720896, 6, 2293994, 720896, 7, 2162923, 786432, 5, 2228459, 786432, 6, 2293995, 786432, 7, 2162924, 851968, 5, 2228460, 851968, 6, 2293996, 851968, 7, 2162925, 655360, 5, 2228461, 655360, 6, 2293997, 655360, 7, 2162926, 720896, 5, 2228462, 720896, 6, 2293998, 720896, 7, 2162927, 786432, 5, 2228463, 786432, 6, 2293999, 786432, 7, 2162928, 851968, 5, 2228464, 851968, 6, 2294000, 851968, 7, 2162929, 655360, 5, 2228465, 655360, 6, 2294001, 655360, 7, 2162930, 720896, 5, 2228466, 720896, 6, 2294002, 720896, 7, 2162931, 786432, 5, 2228467, 786432, 6, 2294003, 786432, 7, 2162932, 851968, 5, 2228468, 851968, 6, 2294004, 851968, 7, 2162933, 655360, 5, 2228469, 655360, 6, 2294005, 655360, 7, 2162934, 720896, 5, 2228470, 720896, 6, 2294006, 720896, 7, 2162935, 786432, 5, 2228471, 786432, 6, 2294007, 786432, 7, 2162936, 851968, 5, 2228472, 851968, 6, 2294008, 851968, 7, 2162937, 655360, 5, 2228473, 655360, 6, 2294009, 655360, 7, 2162938, 720896, 5, 2228474, 720896, 6, 2294010, 720896, 7, 2162939, 786432, 5, 2228475, 786432, 6, 2294011, 786432, 7, 2162940, 851968, 5, 2228476, 851968, 6, 2294012, 851968, 7, 2162941, 655360, 5, 2228477, 655360, 6, 2294013, 655360, 7, 2162942, 720896, 5, 2228478, 720896, 6, 2294014, 720896, 7, 2162943, 786432, 5, 2228479, 786432, 6, 2294015, 786432, 7, 2162944, 851968, 5, 2228480, 851968, 6, 2294016, 851968, 7, 2162945, 655360, 5, 2228481, 655360, 6, 2294017, 655360, 7, 2162946, 720896, 5, 2228482, 720896, 6, 2294018, 720896, 7, 2162947, 786432, 5, 2228483, 786432, 6, 2294019, 786432, 7, 2162948, 851968, 5, 2228484, 851968, 6, 2294020, 851968, 7, 2162949, 655360, 5, 2228485, 655360, 6, 2294021, 655360, 7, 2294022, 720896, 7, 2294023, 786432, 7, 2162952, 851968, 5, 2228488, 851968, 6, 2294024, 851968, 7, 2162953, 655360, 5, 2228489, 655360, 6, 2294025, 655360, 7, 2162954, 720896, 5, 2228490, 720896, 6, 2294026, 720896, 7, 2162955, 786432, 5, 2228491, 786432, 6, 2294027, 786432, 7, 2162956, 851968, 5, 2228492, 851968, 6, 2294028, 851968, 7, 2162957, 655360, 5, 2228493, 655360, 6, 2294029, 655360, 7, 2162958, 720896, 5, 2228494, 720896, 6, 2294030, 720896, 7, 2162959, 786432, 5, 2228495, 786432, 6, 2294031, 786432, 7, 2162960, 851968, 5, 2228496, 851968, 6, 2294032, 851968, 7, 2490348, 851968, 13, 2490349, 917504, 13, 2490350, 983040, 13, 2555884, 851968, 12, 2621420, 851968, 13, 2555885, 917504, 12, 2621421, 917504, 13, 2555886, 983040, 12, 2621422, 983040, 13, 2686956, 851968, 12, 2752492, 851968, 13, 2686957, 917504, 12, 2752493, 917504, 13, 2686958, 983040, 12, 2752494, 983040, 13, 2818028, 851968, 12, 2818029, 917504, 12, 2818030, 983040, 12, 2490351, 851968, 13, 2490352, 917504, 13, 2490353, 983040, 13, 2555887, 851968, 12, 2621423, 851968, 13, 2555888, 917504, 12, 2621424, 917504, 13, 2555889, 983040, 12, 2621425, 983040, 13, 2686959, 851968, 12, 2752495, 851968, 13, 2686960, 917504, 12, 2752496, 917504, 13, 2686961, 983040, 12, 2752497, 983040, 13, 2818031, 851968, 12, 2818032, 917504, 12, 2818033, 983040, 12, 2490354, 851968, 13, 2490355, 917504, 13, 2490356, 983040, 13, 2555890, 851968, 12, 2621426, 851968, 13, 2555891, 917504, 12, 2621427, 917504, 13, 2555892, 983040, 12, 2621428, 983040, 13, 2686962, 851968, 12, 2752498, 851968, 13, 2686963, 917504, 12, 2752499, 917504, 13, 2686964, 983040, 12, 2752500, 983040, 13, 2818034, 851968, 12, 2818035, 917504, 12, 2818036, 983040, 12, 2490357, 851968, 13, 2490358, 917504, 13, 2555893, 851968, 12, 2621429, 851968, 13, 2555894, 917504, 12, 2621430, 917504, 13, 2686965, 851968, 12, 2752501, 851968, 13, 2686966, 917504, 12, 2752502, 917504, 13, 2818037, 851968, 12, 2818038, 917504, 12, 2490359, 851968, 13, 2490360, 917504, 13, 2490361, 983040, 13, 2555895, 851968, 12, 2621431, 851968, 13, 2555896, 917504, 12, 2621432, 917504, 13, 2555897, 983040, 12, 2621433, 983040, 13, 2686967, 851968, 12, 2752503, 851968, 13, 2686968, 917504, 12, 2752504, 917504, 13, 2686969, 983040, 12, 2752505, 983040, 13, 2818039, 851968, 12, 2818040, 917504, 12, 2818041, 983040, 12, 2490362, 851968, 13, 2490363, 917504, 13, 2490364, 983040, 13, 2555898, 851968, 12, 2621434, 851968, 13, 2555899, 917504, 12, 2621435, 917504, 13, 2555900, 983040, 12, 2621436, 983040, 13, 2686970, 851968, 12, 2752506, 851968, 13, 2686971, 917504, 12, 2752507, 917504, 13, 2686972, 983040, 12, 2752508, 983040, 13, 2818042, 851968, 12, 2818043, 917504, 12, 2818044, 983040, 12, 2490365, 851968, 13, 2490366, 917504, 13, 2490367, 983040, 13, 2555901, 851968, 12, 2621437, 851968, 13, 2555902, 917504, 12, 2621438, 917504, 13, 2555903, 983040, 12, 2621439, 983040, 13, 2686973, 851968, 12, 2752509, 851968, 13, 2686974, 917504, 12, 2752510, 917504, 13, 2686975, 983040, 12, 2752511, 983040, 13, 2818045, 851968, 12, 2818046, 917504, 12, 2818047, 983040, 12, 2424832, 851968, 13, 2424833, 917504, 13, 2424834, 983040, 13, 2490368, 851968, 12, 2555904, 851968, 13, 2490369, 917504, 12, 2555905, 917504, 13, 2490370, 983040, 12, 2555906, 983040, 13, 2621440, 851968, 12, 2686976, 851968, 13, 2621441, 917504, 12, 2686977, 917504, 13, 2621442, 983040, 12, 2686978, 983040, 13, 2752512, 851968, 12, 2752513, 917504, 12, 2752514, 983040, 12, 2424835, 851968, 13, 2490371, 851968, 12, 2555907, 851968, 13, 2621443, 851968, 12, 2686979, 851968, 13, 2752515, 851968, 12, 2424836, 851968, 13, 2424837, 917504, 13, 2424838, 983040, 13, 2490372, 851968, 12, 2555908, 851968, 13, 2490373, 917504, 12, 2555909, 917504, 13, 2490374, 983040, 12, 2555910, 983040, 13, 2621444, 851968, 12, 2686980, 851968, 13, 2621445, 917504, 12, 2686981, 917504, 13, 2621446, 983040, 12, 2686982, 983040, 13, 2752516, 851968, 12, 2752517, 917504, 12, 2752518, 983040, 12, 2424839, 851968, 13, 2424840, 917504, 13, 2424841, 983040, 13, 2490375, 851968, 12, 2555911, 851968, 13, 2490376, 917504, 12, 2555912, 917504, 13, 2490377, 983040, 12, 2555913, 983040, 13, 2621447, 851968, 12, 2686983, 851968, 13, 2621448, 917504, 12, 2686984, 917504, 13, 2621449, 983040, 12, 2686985, 983040, 13, 2752519, 851968, 12, 2752520, 917504, 12, 2752521, 983040, 12, 2424842, 851968, 13, 2424843, 917504, 13, 2424844, 983040, 13, 2490378, 851968, 12, 2555914, 851968, 13, 2490379, 917504, 12, 2555915, 917504, 13, 2490380, 983040, 12, 2555916, 983040, 13, 2621450, 851968, 12, 2686986, 851968, 13, 2621451, 917504, 12, 2686987, 917504, 13, 2621452, 983040, 12, 2686988, 983040, 13, 2752522, 851968, 12, 2752523, 917504, 12, 2752524, 983040, 12, 2424845, 851968, 13, 2424846, 917504, 13, 2424847, 983040, 13, 2490381, 851968, 12, 2555917, 851968, 13, 2490382, 917504, 12, 2555918, 917504, 13, 2490383, 983040, 12, 2555919, 983040, 13, 2621453, 851968, 12, 2686989, 851968, 13, 2621454, 917504, 12, 2686990, 917504, 13, 2621455, 983040, 12, 2686991, 983040, 13, 2752525, 851968, 12, 2752526, 917504, 12, 2752527, 983040, 12, 2424848, 851968, 13, 2424849, 917504, 13, 2424850, 983040, 13, 2490384, 851968, 12, 2555920, 851968, 13, 2490385, 917504, 12, 2555921, 917504, 13, 2490386, 983040, 12, 2555922, 983040, 13, 2621456, 851968, 12, 2686992, 851968, 13, 2621457, 917504, 12, 2686993, 917504, 13, 2621458, 983040, 12, 2686994, 983040, 13, 2752528, 851968, 12, 2752529, 917504, 12, 2752530, 983040, 12, 2424851, 851968, 13, 2424852, 917504, 13, 2424853, 983040, 13, 2490387, 851968, 12, 2555923, 851968, 13, 2490388, 917504, 12, 2555924, 917504, 13, 2490389, 983040, 12, 2555925, 983040, 13, 2621459, 851968, 12, 2686995, 851968, 13, 2621460, 917504, 12, 2686996, 917504, 13, 2621461, 983040, 12, 2686997, 983040, 13, 2752531, 851968, 12, 2752532, 917504, 12, 2752533, 983040, 12, 2424854, 851968, 13, 2424855, 917504, 13, 2424856, 983040, 13, 2490390, 851968, 12, 2555926, 851968, 13, 2490391, 917504, 12, 2555927, 917504, 13, 2490392, 983040, 12, 2555928, 983040, 13, 2621462, 851968, 12, 2686998, 851968, 13, 2621463, 917504, 12, 2686999, 917504, 13, 2621464, 983040, 12, 2687000, 983040, 13, 2752534, 851968, 12, 2752535, 917504, 12, 2752536, 983040, 12, 2424857, 851968, 13, 2424858, 917504, 13, 2424859, 983040, 13, 2490393, 851968, 12, 2555929, 851968, 13, 2490394, 917504, 12, 2555930, 917504, 13, 2490395, 983040, 12, 2555931, 983040, 13, 2621465, 851968, 12, 2687001, 851968, 13, 2621466, 917504, 12, 2687002, 917504, 13, 2621467, 983040, 12, 2687003, 983040, 13, 2752537, 851968, 12, 2752538, 917504, 12, 2752539, 983040, 12, 2424860, 851968, 13, 2424861, 917504, 13, 2424862, 983040, 13, 2490396, 851968, 12, 2555932, 851968, 13, 2490397, 917504, 12, 2555933, 917504, 13, 2490398, 983040, 12, 2555934, 983040, 13, 2621468, 851968, 12, 2687004, 851968, 13, 2621469, 917504, 12, 2687005, 917504, 13, 2621470, 983040, 12, 2687006, 983040, 13, 2752540, 851968, 12, 2752541, 917504, 12, 2752542, 983040, 12, 2424863, 851968, 13, 2424864, 917504, 13, 2424865, 983040, 13, 2490399, 851968, 12, 2555935, 851968, 13, 2490400, 917504, 12, 2555936, 917504, 13, 2490401, 983040, 12, 2555937, 983040, 13, 2621471, 851968, 12, 2687007, 851968, 13, 2621472, 917504, 12, 2687008, 917504, 13, 2621473, 983040, 12, 2687009, 983040, 13, 2752543, 851968, 12, 2752544, 917504, 12, 2752545, 983040, 12, 2424866, 851968, 13, 2424867, 917504, 13, 2424868, 983040, 13, 2490402, 851968, 12, 2555938, 851968, 13, 2490403, 917504, 12, 2555939, 917504, 13, 2490404, 983040, 12, 2555940, 983040, 13, 2621474, 851968, 12, 2687010, 851968, 13, 2621475, 917504, 12, 2687011, 917504, 13, 2621476, 983040, 12, 2687012, 983040, 13, 2752546, 851968, 12, 2752547, 917504, 12, 2752548, 983040, 12, 2424869, 851968, 13, 2424870, 917504, 13, 2424871, 983040, 13, 2490405, 851968, 12, 2555941, 851968, 13, 2490406, 917504, 12, 2555942, 917504, 13, 2490407, 983040, 12, 2555943, 983040, 13, 2621477, 851968, 12, 2687013, 851968, 13, 2621478, 917504, 12, 2687014, 917504, 13, 2621479, 983040, 12, 2687015, 983040, 13, 2752549, 851968, 12, 2752550, 917504, 12, 2752551, 983040, 12, 2424872, 851968, 13, 2490408, 851968, 12, 2555944, 851968, 13, 2621480, 851968, 12, 2687016, 851968, 13, 2752552, 851968, 12, 2359342, 851968, 12, 2424878, 851968, 13, 2359343, 917504, 12, 2424879, 917504, 13, 2359344, 983040, 12, 2424880, 983040, 13, 2490414, 851968, 12, 2555950, 851968, 13, 2490415, 917504, 12, 2555951, 917504, 13, 2490416, 983040, 12, 2555952, 983040, 13, 2621486, 851968, 12, 2687022, 851968, 13, 2621487, 917504, 12, 2687023, 917504, 13, 2621488, 983040, 12, 2687024, 983040, 13, 2752558, 851968, 12, 2752559, 917504, 12, 2752560, 983040, 12, 2359345, 851968, 12, 2424881, 851968, 13, 2359346, 917504, 12, 2424882, 917504, 13, 2359347, 983040, 12, 2424883, 983040, 13, 2490417, 851968, 12, 2555953, 851968, 13, 2490418, 917504, 12, 2555954, 917504, 13, 2490419, 983040, 12, 2555955, 983040, 13, 2621489, 851968, 12, 2687025, 851968, 13, 2621490, 917504, 12, 2687026, 917504, 13, 2621491, 983040, 12, 2687027, 983040, 13, 2752561, 851968, 12, 2752562, 917504, 12, 2752563, 983040, 12, 2359348, 851968, 12, 2424884, 851968, 13, 2359349, 917504, 12, 2424885, 917504, 13, 2359350, 983040, 12, 2424886, 983040, 13, 2490420, 851968, 12, 2555956, 851968, 13, 2490421, 917504, 12, 2555957, 917504, 13, 2490422, 983040, 12, 2555958, 983040, 13, 2621492, 851968, 12, 2687028, 851968, 13, 2621493, 917504, 12, 2687029, 917504, 13, 2621494, 983040, 12, 2687030, 983040, 13, 2752564, 851968, 12, 2752565, 917504, 12, 2752566, 983040, 12, 2359351, 851968, 12, 2424887, 851968, 13, 2359352, 917504, 12, 2424888, 917504, 13, 2359353, 983040, 12, 2424889, 983040, 13, 2490423, 851968, 12, 2555959, 851968, 13, 2490424, 917504, 12, 2555960, 917504, 13, 2490425, 983040, 12, 2555961, 983040, 13, 2621495, 851968, 12, 2687031, 851968, 13, 2621496, 917504, 12, 2687032, 917504, 13, 2621497, 983040, 12, 2687033, 983040, 13, 2752567, 851968, 12, 2752568, 917504, 12, 2752569, 983040, 12, 2359354, 851968, 12, 2424890, 851968, 13, 2359355, 917504, 12, 2424891, 917504, 13, 2359356, 983040, 12, 2424892, 983040, 13, 2490426, 851968, 12, 2555962, 851968, 13, 2490427, 917504, 12, 2555963, 917504, 13, 2490428, 983040, 12, 2555964, 983040, 13, 2621498, 851968, 12, 2687034, 851968, 13, 2621499, 917504, 12, 2687035, 917504, 13, 2621500, 983040, 12, 2687036, 983040, 13, 2752570, 851968, 12, 2752571, 917504, 12, 2752572, 983040, 12, 2359357, 851968, 12, 2424893, 851968, 13, 2359358, 917504, 12, 2424894, 917504, 13, 2359359, 983040, 12, 2424895, 983040, 13, 2490429, 851968, 12, 2555965, 851968, 13, 2490430, 917504, 12, 2555966, 917504, 13, 2490431, 983040, 12, 2555967, 983040, 13, 2621501, 851968, 12, 2687037, 851968, 13, 2621502, 917504, 12, 2687038, 917504, 13, 2621503, 983040, 12, 2687039, 983040, 13, 2752573, 851968, 12, 2752574, 917504, 12, 2752575, 983040, 12, 2359360, 851968, 12, 2424896, 851968, 13, 2359361, 917504, 12, 2424897, 917504, 13, 2359362, 983040, 12, 2424898, 983040, 13, 2490432, 851968, 12, 2555968, 851968, 13, 2490433, 917504, 12, 2555969, 917504, 13, 2490434, 983040, 12, 2555970, 983040, 13, 2621504, 851968, 12, 2687040, 851968, 13, 2621505, 917504, 12, 2687041, 917504, 13, 2621506, 983040, 12, 2687042, 983040, 13, 2752576, 851968, 12, 2752577, 917504, 12, 2752578, 983040, 12, 2359363, 851968, 12, 2424899, 851968, 13, 2359364, 917504, 12, 2424900, 917504, 13, 2359365, 983040, 12, 2424901, 983040, 13, 2490435, 851968, 12, 2555971, 851968, 13, 2490436, 917504, 12, 2555972, 917504, 13, 2490437, 983040, 12, 2555973, 983040, 13, 2621507, 851968, 12, 2687043, 851968, 13, 2621508, 917504, 12, 2687044, 917504, 13, 2621509, 983040, 12, 2687045, 983040, 13, 2752579, 851968, 12, 2752580, 917504, 12, 2752581, 983040, 12, 2359366, 851968, 12, 2424902, 851968, 13, 2359367, 917504, 12, 2424903, 917504, 13, 2359368, 983040, 12, 2424904, 983040, 13, 2490438, 851968, 12, 2555974, 851968, 13, 2490439, 917504, 12, 2555975, 917504, 13, 2490440, 983040, 12, 2555976, 983040, 13, 2621510, 851968, 12, 2687046, 851968, 13, 2621511, 917504, 12, 2687047, 917504, 13, 2621512, 983040, 12, 2687048, 983040, 13, 2752582, 851968, 12, 2752583, 917504, 12, 2752584, 983040, 12, 2359369, 851968, 12, 2424905, 851968, 13, 2359370, 917504, 12, 2424906, 917504, 13, 2359371, 983040, 12, 2424907, 983040, 13, 2490441, 851968, 12, 2555977, 851968, 13, 2490442, 917504, 12, 2555978, 917504, 13, 2490443, 983040, 12, 2555979, 983040, 13, 2621513, 851968, 12, 2687049, 851968, 13, 2621514, 917504, 12, 2687050, 917504, 13, 2621515, 983040, 12, 2687051, 983040, 13, 2752585, 851968, 12, 2752586, 917504, 12, 2752587, 983040, 12, 2359372, 851968, 12, 2424908, 851968, 13, 2359373, 917504, 12, 2424909, 917504, 13, 2359374, 983040, 12, 2424910, 983040, 13, 2490444, 851968, 12, 2555980, 851968, 13, 2490445, 917504, 12, 2555981, 917504, 13, 2490446, 983040, 12, 2555982, 983040, 13, 2621516, 851968, 12, 2687052, 851968, 13, 2621517, 917504, 12, 2687053, 917504, 13, 2621518, 983040, 12, 2687054, 983040, 13, 2752588, 851968, 12, 2752589, 917504, 12, 2752590, 983040, 12, 2359375, 851968, 12, 2424911, 851968, 13, 2359376, 917504, 12, 2424912, 917504, 13, 2359377, 983040, 12, 2424913, 983040, 13, 2490447, 851968, 12, 2555983, 851968, 13, 2490448, 917504, 12, 2555984, 917504, 13, 2490449, 983040, 12, 2555985, 983040, 13, 2621519, 851968, 12, 2687055, 851968, 13, 2621520, 917504, 12, 2687056, 917504, 13, 2621521, 983040, 12, 2687057, 983040, 13, 2752591, 851968, 12, 2752592, 917504, 12, 2752593, 983040, 12, 2359378, 851968, 12, 2424914, 851968, 13, 2359379, 917504, 12, 2424915, 917504, 13, 2359380, 983040, 12, 2424916, 983040, 13, 2490450, 851968, 12, 2555986, 851968, 13, 2490451, 917504, 12, 2555987, 917504, 13, 2490452, 983040, 12, 2555988, 983040, 13, 2621522, 851968, 12, 2687058, 851968, 13, 2621523, 917504, 12, 2687059, 917504, 13, 2621524, 983040, 12, 2687060, 983040, 13, 2752594, 851968, 12, 2752595, 917504, 12, 2752596, 983040, 12, 2359381, 851968, 12, 2424917, 851968, 13, 2359382, 917504, 12, 2424918, 917504, 13, 2359383, 983040, 12, 2424919, 983040, 13, 2490453, 851968, 12, 2555989, 851968, 13, 2490454, 917504, 12, 2555990, 917504, 13, 2490455, 983040, 12, 2555991, 983040, 13, 2621525, 851968, 12, 2687061, 851968, 13, 2621526, 917504, 12, 2687062, 917504, 13, 2621527, 983040, 12, 2687063, 983040, 13, 2752597, 851968, 12, 2752598, 917504, 12, 2752599, 983040, 12, 2359384, 851968, 12, 2424920, 851968, 13, 2359385, 917504, 12, 2424921, 917504, 13, 2359386, 983040, 12, 2424922, 983040, 13, 2490456, 851968, 12, 2555992, 851968, 13, 2490457, 917504, 12, 2555993, 917504, 13, 2490458, 983040, 12, 2555994, 983040, 13, 2621528, 851968, 12, 2687064, 851968, 13, 2621529, 917504, 12, 2687065, 917504, 13, 2621530, 983040, 12, 2687066, 983040, 13, 2752600, 851968, 12, 2752601, 917504, 12, 2752602, 983040, 12, 2359387, 851968, 12, 2424923, 851968, 13, 2359388, 917504, 12, 2424924, 917504, 13, 2359389, 983040, 12, 2424925, 983040, 13, 2490459, 851968, 12, 2555995, 851968, 13, 2490460, 917504, 12, 2555996, 917504, 13, 2490461, 983040, 12, 2555997, 983040, 13, 2621531, 851968, 12, 2687067, 851968, 13, 2621532, 917504, 12, 2687068, 917504, 13, 2621533, 983040, 12, 2687069, 983040, 13, 2752603, 851968, 12, 2752604, 917504, 12, 2752605, 983040, 12, 2359390, 851968, 12, 2424926, 851968, 13, 2359391, 917504, 12, 2424927, 917504, 13, 2490462, 851968, 12, 2555998, 851968, 13, 2490463, 917504, 12, 2555999, 917504, 13, 2621534, 851968, 12, 2687070, 851968, 13, 2621535, 917504, 12, 2687071, 917504, 13, 2752606, 851968, 12, 2752607, 917504, 12, 2359392, 851968, 12, 2424928, 851968, 13, 2359393, 917504, 12, 2424929, 917504, 13, 2359394, 983040, 12, 2424930, 983040, 13, 2490464, 851968, 12, 2556000, 851968, 13, 2490465, 917504, 12, 2556001, 917504, 13, 2490466, 983040, 12, 2556002, 983040, 13, 2621536, 851968, 12, 2687072, 851968, 13, 2621537, 917504, 12, 2687073, 917504, 13, 2621538, 983040, 12, 2687074, 983040, 13, 2752608, 851968, 12, 2752609, 917504, 12, 2752610, 983040, 12, 2359395, 851968, 12, 2424931, 851968, 13, 2359396, 917504, 12, 2424932, 917504, 13, 2359397, 983040, 12, 2424933, 983040, 13, 2490467, 851968, 12, 2556003, 851968, 13, 2490468, 917504, 12, 2556004, 917504, 13, 2490469, 983040, 12, 2556005, 983040, 13, 2621539, 851968, 12, 2687075, 851968, 13, 2621540, 917504, 12, 2687076, 917504, 13, 2621541, 983040, 12, 2687077, 983040, 13, 2752611, 851968, 12, 2752612, 917504, 12, 2752613, 983040, 12, 2359398, 851968, 12, 2424934, 851968, 13, 2359399, 917504, 12, 2424935, 917504, 13, 2359400, 983040, 12, 2424936, 983040, 13, 2490470, 851968, 12, 2556006, 851968, 13, 2490471, 917504, 12, 2556007, 917504, 13, 2490472, 983040, 12, 2556008, 983040, 13, 2621542, 851968, 12, 2687078, 851968, 13, 2621543, 917504, 12, 2687079, 917504, 13, 2621544, 983040, 12, 2687080, 983040, 13, 2752614, 851968, 12, 2752615, 917504, 12, 2752616, 983040, 12, 2359401, 851968, 12, 2424937, 851968, 13, 2359402, 917504, 12, 2424938, 917504, 13, 2359403, 983040, 12, 2424939, 983040, 13, 2490473, 851968, 12, 2556009, 851968, 13, 2490474, 917504, 12, 2556010, 917504, 13, 2490475, 983040, 12, 2556011, 983040, 13, 2621545, 851968, 12, 2687081, 851968, 13, 2621546, 917504, 12, 2687082, 917504, 13, 2621547, 983040, 12, 2687083, 983040, 13, 2752617, 851968, 12, 2752618, 917504, 12, 2752619, 983040, 12, 2359404, 851968, 12, 2424940, 851968, 13, 2359405, 917504, 12, 2424941, 917504, 13, 2359406, 983040, 12, 2424942, 983040, 13, 2490476, 851968, 12, 2556012, 851968, 13, 2490477, 917504, 12, 2556013, 917504, 13, 2490478, 983040, 12, 2556014, 983040, 13, 2621548, 851968, 12, 2687084, 851968, 13, 2621549, 917504, 12, 2687085, 917504, 13, 2621550, 983040, 12, 2687086, 983040, 13, 2752620, 851968, 12, 2752621, 917504, 12, 2752622, 983040, 12, 2359407, 851968, 12, 2424943, 851968, 13, 2359408, 917504, 12, 2424944, 917504, 13, 2359409, 983040, 12, 2424945, 983040, 13, 2490479, 851968, 12, 2556015, 851968, 13, 2490480, 917504, 12, 2556016, 917504, 13, 2490481, 983040, 12, 2556017, 983040, 13, 2621551, 851968, 12, 2687087, 851968, 13, 2621552, 917504, 12, 2687088, 917504, 13, 2621553, 983040, 12, 2687089, 983040, 13, 2752623, 851968, 12, 2752624, 917504, 12, 2752625, 983040, 12, 2359410, 851968, 12, 2424946, 851968, 13, 2359411, 917504, 12, 2424947, 917504, 13, 2359412, 983040, 12, 2424948, 983040, 13, 2490482, 851968, 12, 2556018, 851968, 13, 2490483, 917504, 12, 2556019, 917504, 13, 2490484, 983040, 12, 2556020, 983040, 13, 2621554, 851968, 12, 2687090, 851968, 13, 2621555, 917504, 12, 2687091, 917504, 13, 2621556, 983040, 12, 2687092, 983040, 13, 2752626, 851968, 12, 2752627, 917504, 12, 2752628, 983040, 12, 2359413, 851968, 12, 2424949, 851968, 13, 2359414, 917504, 12, 2424950, 917504, 13, 2359415, 983040, 12, 2424951, 983040, 13, 2490485, 851968, 12, 2556021, 851968, 13, 2490486, 917504, 12, 2556022, 917504, 13, 2490487, 983040, 12, 2556023, 983040, 13, 2621557, 851968, 12, 2687093, 851968, 13, 2621558, 917504, 12, 2687094, 917504, 13, 2621559, 983040, 12, 2687095, 983040, 13, 2752629, 851968, 12, 2752630, 917504, 12, 2752631, 983040, 12, 2359416, 851968, 12, 2424952, 851968, 13, 2359417, 917504, 12, 2424953, 917504, 13, 2359418, 983040, 12, 2424954, 983040, 13, 2490488, 851968, 12, 2556024, 851968, 13, 2490489, 917504, 12, 2556025, 917504, 13, 2490490, 983040, 12, 2556026, 983040, 13, 2621560, 851968, 12, 2687096, 851968, 13, 2621561, 917504, 12, 2687097, 917504, 13, 2621562, 983040, 12, 2687098, 983040, 13, 2752632, 851968, 12, 2752633, 917504, 12, 2752634, 983040, 12, 2359419, 851968, 12, 2424955, 851968, 13, 2359420, 917504, 12, 2424956, 917504, 13, 2359421, 983040, 12, 2424957, 983040, 13, 2490491, 851968, 12, 2556027, 851968, 13, 2490492, 917504, 12, 2556028, 917504, 13, 2490493, 983040, 12, 2556029, 983040, 13, 2621563, 851968, 12, 2687099, 851968, 13, 2621564, 917504, 12, 2687100, 917504, 13, 2621565, 983040, 12, 2687101, 983040, 13, 2752635, 851968, 12, 2752636, 917504, 12, 2752637, 983040, 12, 2359422, 851968, 12, 2424958, 851968, 13, 2359423, 917504, 12, 2424959, 917504, 13, 2359424, 983040, 12, 2424960, 983040, 13, 2490494, 851968, 12, 2556030, 851968, 13, 2490495, 917504, 12, 2556031, 917504, 13, 2490496, 983040, 12, 2556032, 983040, 13, 2621566, 851968, 12, 2687102, 851968, 13, 2621567, 917504, 12, 2687103, 917504, 13, 2621568, 983040, 12, 2687104, 983040, 13, 2752638, 851968, 12, 2752639, 917504, 12, 2752640, 983040, 12, 2359425, 851968, 12, 2424961, 851968, 13, 2359426, 917504, 12, 2424962, 917504, 13, 2359427, 983040, 12, 2424963, 983040, 13, 2490497, 851968, 12, 2556033, 851968, 13, 2490498, 917504, 12, 2556034, 917504, 13, 2490499, 983040, 12, 2556035, 983040, 13, 2621569, 851968, 12, 2687105, 851968, 13, 2621570, 917504, 12, 2687106, 917504, 13, 2621571, 983040, 12, 2687107, 983040, 13, 2752641, 851968, 12, 2752642, 917504, 12, 2752643, 983040, 12, 2359428, 851968, 12, 2424964, 851968, 13, 2359429, 917504, 12, 2424965, 917504, 13, 2359430, 983040, 12, 2424966, 983040, 13, 2490500, 851968, 12, 2556036, 851968, 13, 2490501, 917504, 12, 2556037, 917504, 13, 2490502, 983040, 12, 2556038, 983040, 13, 2621572, 851968, 12, 2687108, 851968, 13, 2621573, 917504, 12, 2687109, 917504, 13, 2621574, 983040, 12, 2687110, 983040, 13, 2752644, 851968, 12, 2752645, 917504, 12, 2752646, 983040, 12, 2359431, 851968, 12, 2424967, 851968, 13, 2359432, 917504, 12, 2424968, 917504, 13, 2359433, 983040, 12, 2424969, 983040, 13, 2490503, 851968, 12, 2556039, 851968, 13, 2490504, 917504, 12, 2556040, 917504, 13, 2490505, 983040, 12, 2556041, 983040, 13, 2621575, 851968, 12, 2687111, 851968, 13, 2621576, 917504, 12, 2687112, 917504, 13, 2621577, 983040, 12, 2687113, 983040, 13, 2752647, 851968, 12, 2752648, 917504, 12, 2752649, 983040, 12, 2359434, 851968, 12, 2424970, 851968, 13, 2359435, 917504, 12, 2424971, 917504, 13, 2359436, 983040, 12, 2424972, 983040, 13, 2490506, 851968, 12, 2556042, 851968, 13, 2490507, 917504, 12, 2556043, 917504, 13, 2490508, 983040, 12, 2556044, 983040, 13, 2621578, 851968, 12, 2687114, 851968, 13, 2621579, 917504, 12, 2687115, 917504, 13, 2621580, 983040, 12, 2687116, 983040, 13, 2752650, 851968, 12, 2752651, 917504, 12, 2752652, 983040, 12, 2359437, 851968, 12, 2424973, 851968, 13, 2359438, 917504, 12, 2424974, 917504, 13, 2359439, 983040, 12, 2424975, 983040, 13, 2490509, 851968, 12, 2556045, 851968, 13, 2490510, 917504, 12, 2556046, 917504, 13, 2490511, 983040, 12, 2556047, 983040, 13, 2621581, 851968, 12, 2687117, 851968, 13, 2621582, 917504, 12, 2687118, 917504, 13, 2621583, 983040, 12, 2687119, 983040, 13, 2752653, 851968, 12, 2752654, 917504, 12, 2752655, 983040, 12, 2359440, 851968, 12, 2424976, 851968, 13, 2359441, 917504, 12, 2424977, 917504, 13, 2359442, 983040, 12, 2424978, 983040, 13, 2490512, 851968, 12, 2556048, 851968, 13, 2490513, 917504, 12, 2556049, 917504, 13, 2490514, 983040, 12, 2556050, 983040, 13, 2621584, 851968, 12, 2687120, 851968, 13, 2621585, 917504, 12, 2687121, 917504, 13, 2621586, 983040, 12, 2687122, 983040, 13, 2752656, 851968, 12, 2752657, 917504, 12, 2752658, 983040, 12, 2359443, 851968, 12, 2424979, 851968, 13, 2359444, 917504, 12, 2424980, 917504, 13, 2359445, 983040, 12, 2424981, 983040, 13, 2490515, 851968, 12, 2556051, 851968, 13, 2490516, 917504, 12, 2556052, 917504, 13, 2490517, 983040, 12, 2556053, 983040, 13, 2621587, 851968, 12, 2687123, 851968, 13, 2621588, 917504, 12, 2687124, 917504, 13, 2621589, 983040, 12, 2687125, 983040, 13, 2752659, 851968, 12, 2752660, 917504, 12, 2752661, 983040, 12, 2359446, 851968, 12, 2424982, 851968, 13, 2359447, 917504, 12, 2424983, 917504, 13, 2359448, 983040, 12, 2424984, 983040, 13, 2490518, 851968, 12, 2556054, 851968, 13, 2490519, 917504, 12, 2556055, 917504, 13, 2490520, 983040, 12, 2556056, 983040, 13, 2621590, 851968, 12, 2687126, 851968, 13, 2621591, 917504, 12, 2687127, 917504, 13, 2621592, 983040, 12, 2687128, 983040, 13, 2752662, 851968, 12, 2752663, 917504, 12, 2752664, 983040, 12, 2359449, 851968, 12, 2424985, 851968, 13, 2359450, 917504, 12, 2424986, 917504, 13, 2359451, 983040, 12, 2424987, 983040, 13, 2490521, 851968, 12, 2556057, 851968, 13, 2490522, 917504, 12, 2556058, 917504, 13, 2490523, 983040, 12, 2556059, 983040, 13, 2621593, 851968, 12, 2687129, 851968, 13, 2621594, 917504, 12, 2687130, 917504, 13, 2621595, 983040, 12, 2687131, 983040, 13, 2752665, 851968, 12, 2752666, 917504, 12, 2752667, 983040, 12, 2359452, 851968, 12, 2424988, 851968, 13, 2359453, 917504, 12, 2424989, 917504, 13, 2359454, 983040, 12, 2424990, 983040, 13, 2490524, 851968, 12, 2556060, 851968, 13, 2490525, 917504, 12, 2556061, 917504, 13, 2490526, 983040, 12, 2556062, 983040, 13, 2621596, 851968, 12, 2687132, 851968, 13, 2621597, 917504, 12, 2687133, 917504, 13, 2621598, 983040, 12, 2687134, 983040, 13, 2752668, 851968, 12, 2752669, 917504, 12, 2752670, 983040, 12, 2359455, 851968, 12, 2424991, 851968, 13, 2359456, 917504, 12, 2424992, 917504, 13, 2359457, 983040, 12, 2424993, 983040, 13, 2490527, 851968, 12, 2556063, 851968, 13, 2490528, 917504, 12, 2556064, 917504, 13, 2490529, 983040, 12, 2556065, 983040, 13, 2621599, 851968, 12, 2687135, 851968, 13, 2621600, 917504, 12, 2687136, 917504, 13, 2621601, 983040, 12, 2687137, 983040, 13, 2752671, 851968, 12, 2752672, 917504, 12, 2752673, 983040, 12, 2359458, 851968, 12, 2424994, 851968, 13, 2359459, 917504, 12, 2424995, 917504, 13, 2359460, 983040, 12, 2424996, 983040, 13, 2490530, 851968, 12, 2556066, 851968, 13, 2490531, 917504, 12, 2556067, 917504, 13, 2490532, 983040, 12, 2556068, 983040, 13, 2621602, 851968, 12, 2687138, 851968, 13, 2621603, 917504, 12, 2687139, 917504, 13, 2621604, 983040, 12, 2687140, 983040, 13, 2752674, 851968, 12, 2752675, 917504, 12, 2752676, 983040, 12, 2359461, 851968, 12, 2424997, 851968, 13, 2359462, 917504, 12, 2424998, 917504, 13, 2359463, 983040, 12, 2424999, 983040, 13, 2490533, 851968, 12, 2556069, 851968, 13, 2490534, 917504, 12, 2556070, 917504, 13, 2490535, 983040, 12, 2556071, 983040, 13, 2621605, 851968, 12, 2687141, 851968, 13, 2621606, 917504, 12, 2687142, 917504, 13, 2621607, 983040, 12, 2687143, 983040, 13, 2752677, 851968, 12, 2752678, 917504, 12, 2752679, 983040, 12, 2359464, 851968, 12, 2425000, 851968, 13, 2359465, 917504, 12, 2425001, 917504, 13, 2359466, 983040, 12, 2425002, 983040, 13, 2490536, 851968, 12, 2556072, 851968, 13, 2490537, 917504, 12, 2556073, 917504, 13, 2490538, 983040, 12, 2556074, 983040, 13, 2621608, 851968, 12, 2687144, 851968, 13, 2621609, 917504, 12, 2687145, 917504, 13, 2621610, 983040, 12, 2687146, 983040, 13, 2752680, 851968, 12, 2752681, 917504, 12, 2752682, 983040, 12, 2359467, 851968, 12, 2425003, 851968, 13, 2359468, 917504, 12, 2425004, 917504, 13, 2359469, 983040, 12, 2425005, 983040, 13, 2490539, 851968, 12, 2556075, 851968, 13, 2490540, 917504, 12, 2556076, 917504, 13, 2490541, 983040, 12, 2556077, 983040, 13, 2621611, 851968, 12, 2687147, 851968, 13, 2621612, 917504, 12, 2687148, 917504, 13, 2621613, 983040, 12, 2687149, 983040, 13, 2752683, 851968, 12, 2752684, 917504, 12, 2752685, 983040, 12, 2359470, 851968, 12, 2425006, 851968, 13, 2359471, 917504, 12, 2425007, 917504, 13, 2359472, 983040, 12, 2425008, 983040, 13, 2490542, 851968, 12, 2556078, 851968, 13, 2490543, 917504, 12, 2556079, 917504, 13, 2490544, 983040, 12, 2556080, 983040, 13, 2621614, 851968, 12, 2687150, 851968, 13, 2621615, 917504, 12, 2687151, 917504, 13, 2621616, 983040, 12, 2687152, 983040, 13, 2752686, 851968, 12, 2752687, 917504, 12, 2752688, 983040, 12, 2359473, 851968, 12, 2425009, 851968, 13, 2359474, 917504, 12, 2425010, 917504, 13, 2359475, 983040, 12, 2425011, 983040, 13, 2490545, 851968, 12, 2556081, 851968, 13, 2490546, 917504, 12, 2556082, 917504, 13, 2490547, 983040, 12, 2556083, 983040, 13, 2621617, 851968, 12, 2687153, 851968, 13, 2621618, 917504, 12, 2687154, 917504, 13, 2621619, 983040, 12, 2687155, 983040, 13, 2752689, 851968, 12, 2752690, 917504, 12, 2752691, 983040, 12, 2359476, 851968, 12, 2425012, 851968, 13, 2359477, 917504, 12, 2425013, 917504, 13, 2359478, 983040, 12, 2425014, 983040, 13, 2490548, 851968, 12, 2556084, 851968, 13, 2490549, 917504, 12, 2556085, 917504, 13, 2490550, 983040, 12, 2556086, 983040, 13, 2621620, 851968, 12, 2687156, 851968, 13, 2621621, 917504, 12, 2687157, 917504, 13, 2621622, 983040, 12, 2687158, 983040, 13, 2752692, 851968, 12, 2752693, 917504, 12, 2752694, 983040, 12, 2359479, 851968, 12, 2425015, 851968, 13, 2359480, 917504, 12, 2425016, 917504, 13, 2490551, 851968, 12, 2556087, 851968, 13, 2490552, 917504, 12, 2556088, 917504, 13, 2621623, 851968, 12, 2687159, 851968, 13, 2621624, 917504, 12, 2687160, 917504, 13, 2752695, 851968, 12, 2752696, 917504, 12, 2359481, 851968, 12, 2425017, 851968, 13, 2359482, 917504, 12, 2425018, 917504, 13, 2359483, 983040, 12, 2425019, 983040, 13, 2490553, 851968, 12, 2556089, 851968, 13, 2490554, 917504, 12, 2556090, 917504, 13, 2490555, 983040, 12, 2556091, 983040, 13, 2621625, 851968, 12, 2687161, 851968, 13, 2621626, 917504, 12, 2687162, 917504, 13, 2621627, 983040, 12, 2687163, 983040, 13, 2752697, 851968, 12, 2752698, 917504, 12, 2752699, 983040, 12, 2359484, 851968, 12, 2425020, 851968, 13, 2359485, 917504, 12, 2425021, 917504, 13, 2359486, 983040, 12, 2425022, 983040, 13, 2490556, 851968, 12, 2556092, 851968, 13, 2490557, 917504, 12, 2556093, 917504, 13, 2490558, 983040, 12, 2556094, 983040, 13, 2621628, 851968, 12, 2687164, 851968, 13, 2621629, 917504, 12, 2687165, 917504, 13, 2621630, 983040, 12, 2687166, 983040, 13, 2752700, 851968, 12, 2752701, 917504, 12, 2752702, 983040, 12, 2359487, 851968, 12, 2425023, 851968, 13, 2359488, 917504, 12, 2425024, 917504, 13, 2359489, 983040, 12, 2425025, 983040, 13, 2490559, 851968, 12, 2556095, 851968, 13, 2490560, 917504, 12, 2556096, 917504, 13, 2490561, 983040, 12, 2556097, 983040, 13, 2621631, 851968, 12, 2687167, 851968, 13, 2621632, 917504, 12, 2687168, 917504, 13, 2621633, 983040, 12, 2687169, 983040, 13, 2752703, 851968, 12, 2752704, 917504, 12, 2752705, 983040, 12, 2359490, 851968, 12, 2425026, 851968, 13, 2359491, 917504, 12, 2425027, 917504, 13, 2359492, 983040, 12, 2425028, 983040, 13, 2490562, 851968, 12, 2556098, 851968, 13, 2490563, 917504, 12, 2556099, 917504, 13, 2490564, 983040, 12, 2556100, 983040, 13, 2621634, 851968, 12, 2687170, 851968, 13, 2621635, 917504, 12, 2687171, 917504, 13, 2621636, 983040, 12, 2687172, 983040, 13, 2752706, 851968, 12, 2752707, 917504, 12, 2752708, 983040, 12, 2359493, 851968, 12, 2425029, 851968, 13, 2359494, 917504, 12, 2425030, 917504, 13, 2359495, 983040, 12, 2425031, 983040, 13, 2490565, 851968, 12, 2556101, 851968, 13, 2490566, 917504, 12, 2556102, 917504, 13, 2490567, 983040, 12, 2556103, 983040, 13, 2621637, 851968, 12, 2687173, 851968, 13, 2621638, 917504, 12, 2687174, 917504, 13, 2621639, 983040, 12, 2687175, 983040, 13, 2752709, 851968, 12, 2752710, 917504, 12, 2752711, 983040, 12, 2359496, 851968, 12, 2425032, 851968, 13, 2359497, 917504, 12, 2425033, 917504, 13, 2359498, 983040, 12, 2425034, 983040, 13, 2490568, 851968, 12, 2556104, 851968, 13, 2490569, 917504, 12, 2556105, 917504, 13, 2490570, 983040, 12, 2556106, 983040, 13, 2621640, 851968, 12, 2687176, 851968, 13, 2621641, 917504, 12, 2687177, 917504, 13, 2621642, 983040, 12, 2687178, 983040, 13, 2752712, 851968, 12, 2752713, 917504, 12, 2752714, 983040, 12, 2359499, 851968, 12, 2425035, 851968, 13, 2359500, 917504, 12, 2425036, 917504, 13, 2359501, 983040, 12, 2425037, 983040, 13, 2490571, 851968, 12, 2556107, 851968, 13, 2490572, 917504, 12, 2556108, 917504, 13, 2490573, 983040, 12, 2556109, 983040, 13, 2621643, 851968, 12, 2687179, 851968, 13, 2621644, 917504, 12, 2687180, 917504, 13, 2621645, 983040, 12, 2687181, 983040, 13, 2752715, 851968, 12, 2752716, 917504, 12, 2752717, 983040, 12, 2359502, 851968, 12, 2425038, 851968, 13, 2359503, 917504, 12, 2425039, 917504, 13, 2359504, 983040, 12, 2425040, 983040, 13, 2490574, 851968, 12, 2556110, 851968, 13, 2490575, 917504, 12, 2556111, 917504, 13, 2490576, 983040, 12, 2556112, 983040, 13, 2621646, 851968, 12, 2687182, 851968, 13, 2621647, 917504, 12, 2687183, 917504, 13, 2621648, 983040, 12, 2687184, 983040, 13, 2752718, 851968, 12, 2752719, 917504, 12, 2752720, 983040, 12, 2359505, 851968, 12, 2425041, 851968, 13, 2359506, 917504, 12, 2425042, 917504, 13, 2359507, 983040, 12, 2425043, 983040, 13, 2490577, 851968, 12, 2556113, 851968, 13, 2490578, 917504, 12, 2556114, 917504, 13, 2490579, 983040, 12, 2556115, 983040, 13, 2621649, 851968, 12, 2687185, 851968, 13, 2621650, 917504, 12, 2687186, 917504, 13, 2621651, 983040, 12, 2687187, 983040, 13, 2752721, 851968, 12, 2752722, 917504, 12, 2752723, 983040, 12, 2359508, 851968, 12, 2425044, 851968, 13, 2359509, 917504, 12, 2425045, 917504, 13, 2359510, 983040, 12, 2425046, 983040, 13, 2490580, 851968, 12, 2556116, 851968, 13, 2490581, 917504, 12, 2556117, 917504, 13, 2490582, 983040, 12, 2556118, 983040, 13, 2621652, 851968, 12, 2687188, 851968, 13, 2621653, 917504, 12, 2687189, 917504, 13, 2621654, 983040, 12, 2687190, 983040, 13, 2752724, 851968, 12, 2752725, 917504, 12, 2752726, 983040, 12, 2359511, 851968, 12, 2425047, 851968, 13, 2359512, 917504, 12, 2425048, 917504, 13, 2359513, 983040, 12, 2425049, 983040, 13, 2490583, 851968, 12, 2556119, 851968, 13, 2490584, 917504, 12, 2556120, 917504, 13, 2490585, 983040, 12, 2556121, 983040, 13, 2621655, 851968, 12, 2687191, 851968, 13, 2621656, 917504, 12, 2687192, 917504, 13, 2621657, 983040, 12, 2687193, 983040, 13, 2752727, 851968, 12, 2752728, 917504, 12, 2752729, 983040, 12, 2359514, 851968, 12, 2425050, 851968, 13, 2359515, 917504, 12, 2425051, 917504, 13, 2359516, 983040, 12, 2425052, 983040, 13, 2490586, 851968, 12, 2556122, 851968, 13, 2490587, 917504, 12, 2556123, 917504, 13, 2490588, 983040, 12, 2556124, 983040, 13, 2621658, 851968, 12, 2687194, 851968, 13, 2621659, 917504, 12, 2687195, 917504, 13, 2621660, 983040, 12, 2687196, 983040, 13, 2752730, 851968, 12, 2752731, 917504, 12, 2752732, 983040, 12, 2359517, 851968, 12, 2425053, 851968, 13, 2490589, 851968, 12, 2556125, 851968, 13, 2621661, 851968, 12, 2687197, 851968, 13, 2752733, 851968, 12, 2359525, 851968, 12, 2425061, 851968, 13, 2359526, 917504, 12, 2425062, 917504, 13, 2359527, 983040, 12, 2425063, 983040, 13, 2490597, 851968, 12, 2556133, 851968, 13, 2490598, 917504, 12, 2556134, 917504, 13, 2490599, 983040, 12, 2556135, 983040, 13, 2621669, 851968, 12, 2687205, 851968, 13, 2621670, 917504, 12, 2687206, 917504, 13, 2621671, 983040, 12, 2687207, 983040, 13, 2752741, 851968, 12, 2752742, 917504, 12, 2752743, 983040, 12, 2359528, 851968, 12, 2425064, 851968, 13, 2359529, 917504, 12, 2425065, 917504, 13, 2359530, 983040, 12, 2425066, 983040, 13, 2490600, 851968, 12, 2556136, 851968, 13, 2490601, 917504, 12, 2556137, 917504, 13, 2490602, 983040, 12, 2556138, 983040, 13, 2621672, 851968, 12, 2687208, 851968, 13, 2621673, 917504, 12, 2687209, 917504, 13, 2621674, 983040, 12, 2687210, 983040, 13, 2752744, 851968, 12, 2752745, 917504, 12, 2752746, 983040, 12, 2359531, 851968, 12, 2425067, 851968, 13, 2359532, 917504, 12, 2425068, 917504, 13, 2359533, 983040, 12, 2425069, 983040, 13, 2490603, 851968, 12, 2556139, 851968, 13, 2490604, 917504, 12, 2556140, 917504, 13, 2490605, 983040, 12, 2556141, 983040, 13, 2621675, 851968, 12, 2687211, 851968, 13, 2621676, 917504, 12, 2687212, 917504, 13, 2621677, 983040, 12, 2687213, 983040, 13, 2752747, 851968, 12, 2752748, 917504, 12, 2752749, 983040, 12, 2359534, 851968, 12, 2425070, 851968, 13, 2359535, 917504, 12, 2425071, 917504, 13, 2359536, 983040, 12, 2425072, 983040, 13, 2490606, 851968, 12, 2556142, 851968, 13, 2490607, 917504, 12, 2556143, 917504, 13, 2490608, 983040, 12, 2556144, 983040, 13, 2621678, 851968, 12, 2687214, 851968, 13, 2621679, 917504, 12, 2687215, 917504, 13, 2621680, 983040, 12, 2687216, 983040, 13, 2752750, 851968, 12, 2752751, 917504, 12, 2752752, 983040, 12, 2359537, 851968, 12, 2425073, 851968, 13, 2359538, 917504, 12, 2425074, 917504, 13, 2359539, 983040, 12, 2425075, 983040, 13, 2490609, 851968, 12, 2556145, 851968, 13, 2490610, 917504, 12, 2556146, 917504, 13, 2490611, 983040, 12, 2556147, 983040, 13, 2621681, 851968, 12, 2687217, 851968, 13, 2621682, 917504, 12, 2687218, 917504, 13, 2621683, 983040, 12, 2687219, 983040, 13, 2752753, 851968, 12, 2752754, 917504, 12, 2752755, 983040, 12, 2359540, 851968, 12, 2425076, 851968, 13, 2359541, 917504, 12, 2425077, 917504, 13, 2359542, 983040, 12, 2425078, 983040, 13, 2490612, 851968, 12, 2556148, 851968, 13, 2490613, 917504, 12, 2556149, 917504, 13, 2490614, 983040, 12, 2556150, 983040, 13, 2621684, 851968, 12, 2687220, 851968, 13, 2621685, 917504, 12, 2687221, 917504, 13, 2621686, 983040, 12, 2687222, 983040, 13, 2752756, 851968, 12, 2752757, 917504, 12, 2752758, 983040, 12, 2359543, 851968, 12, 2425079, 851968, 13, 2359544, 917504, 12, 2425080, 917504, 13, 2359545, 983040, 12, 2425081, 983040, 13, 2490615, 851968, 12, 2556151, 851968, 13, 2490616, 917504, 12, 2556152, 917504, 13, 2490617, 983040, 12, 2556153, 983040, 13, 2621687, 851968, 12, 2687223, 851968, 13, 2621688, 917504, 12, 2687224, 917504, 13, 2621689, 983040, 12, 2687225, 983040, 13, 2752759, 851968, 12, 2752760, 917504, 12, 2752761, 983040, 12, 2359546, 851968, 12, 2425082, 851968, 13, 2359547, 917504, 12, 2425083, 917504, 13, 2359548, 983040, 12, 2425084, 983040, 13, 2490618, 851968, 12, 2556154, 851968, 13, 2490619, 917504, 12, 2556155, 917504, 13, 2490620, 983040, 12, 2556156, 983040, 13, 2621690, 851968, 12, 2687226, 851968, 13, 2621691, 917504, 12, 2687227, 917504, 13, 2621692, 983040, 12, 2687228, 983040, 13, 2752762, 851968, 12, 2752763, 917504, 12, 2752764, 983040, 12, 2359549, 851968, 12, 2425085, 851968, 13, 2359550, 917504, 12, 2425086, 917504, 13, 2359551, 983040, 12, 2425087, 983040, 13, 2490621, 851968, 12, 2556157, 851968, 13, 2490622, 917504, 12, 2556158, 917504, 13, 2490623, 983040, 12, 2556159, 983040, 13, 2621693, 851968, 12, 2687229, 851968, 13, 2621694, 917504, 12, 2687230, 917504, 13, 2621695, 983040, 12, 2687231, 983040, 13, 2752765, 851968, 12, 2752766, 917504, 12, 2752767, 983040, 12, 2359552, 851968, 12, 2425088, 851968, 13, 2359553, 917504, 12, 2425089, 917504, 13, 2359554, 983040, 12, 2425090, 983040, 13, 2490624, 851968, 12, 2556160, 851968, 13, 2490625, 917504, 12, 2556161, 917504, 13, 2490626, 983040, 12, 2556162, 983040, 13, 2621696, 851968, 12, 2687232, 851968, 13, 2621697, 917504, 12, 2687233, 917504, 13, 2621698, 983040, 12, 2687234, 983040, 13, 2752768, 851968, 12, 2752769, 917504, 12, 2752770, 983040, 12, 2359555, 851968, 12, 2425091, 851968, 13, 2359556, 917504, 12, 2425092, 917504, 13, 2359557, 983040, 12, 2425093, 983040, 13, 2490627, 851968, 12, 2556163, 851968, 13, 2490628, 917504, 12, 2556164, 917504, 13, 2490629, 983040, 12, 2556165, 983040, 13, 2621699, 851968, 12, 2687235, 851968, 13, 2621700, 917504, 12, 2687236, 917504, 13, 2621701, 983040, 12, 2687237, 983040, 13, 2752771, 851968, 12, 2752772, 917504, 12, 2752773, 983040, 12, 2359558, 851968, 12, 2425094, 851968, 13, 2359559, 917504, 12, 2425095, 917504, 13, 2359560, 983040, 12, 2425096, 983040, 13, 2490630, 851968, 12, 2556166, 851968, 13, 2490631, 917504, 12, 2556167, 917504, 13, 2490632, 983040, 12, 2556168, 983040, 13, 2621702, 851968, 12, 2687238, 851968, 13, 2621703, 917504, 12, 2687239, 917504, 13, 2621704, 983040, 12, 2687240, 983040, 13, 2752774, 851968, 12, 2752775, 917504, 12, 2752776, 983040, 12, 2359561, 851968, 12, 2425097, 851968, 13, 2359562, 917504, 12, 2425098, 917504, 13, 2490633, 851968, 12, 2556169, 851968, 13, 2490634, 917504, 12, 2556170, 917504, 13, 2621705, 851968, 12, 2687241, 851968, 13, 2621706, 917504, 12, 2687242, 917504, 13, 2752777, 851968, 12, 2752778, 917504, 12, 2359563, 851968, 12, 2425099, 851968, 13, 2359564, 917504, 12, 2425100, 917504, 13, 2359565, 983040, 12, 2425101, 983040, 13, 2490635, 851968, 12, 2556171, 851968, 13, 2490636, 917504, 12, 2556172, 917504, 13, 2490637, 983040, 12, 2556173, 983040, 13, 2621707, 851968, 12, 2687243, 851968, 13, 2621708, 917504, 12, 2687244, 917504, 13, 2621709, 983040, 12, 2687245, 983040, 13, 2752779, 851968, 12, 2752780, 917504, 12, 2752781, 983040, 12, 2359566, 851968, 12, 2425102, 851968, 13, 2359567, 917504, 12, 2425103, 917504, 13, 2359568, 983040, 12, 2425104, 983040, 13, 2490638, 851968, 12, 2556174, 851968, 13, 2490639, 917504, 12, 2556175, 917504, 13, 2490640, 983040, 12, 2556176, 983040, 13, 2621710, 851968, 12, 2687246, 851968, 13, 2621711, 917504, 12, 2687247, 917504, 13, 2621712, 983040, 12, 2687248, 983040, 13, 2752782, 851968, 12, 2752783, 917504, 12, 2752784, 983040, 12, 2359523, 851968, 12, 2425059, 851968, 13, 2359524, 917504, 12, 2425060, 917504, 13, 2490595, 851968, 12, 2556131, 851968, 13, 2490596, 917504, 12, 2556132, 917504, 13, 2621667, 851968, 12, 2687203, 851968, 13, 2621668, 917504, 12, 2687204, 917504, 13, 2752739, 851968, 12, 2752740, 917504, 12, 2162915, 655360, 5, 2228451, 655360, 6, 2293987, 655360, 7, 2162916, 720896, 5, 2228452, 720896, 6, 2293988, 720896, 7, 2031771, 1048576, 3, 2097307, 1048576, 4, 2031772, 1114112, 3, 2097308, 1114112, 4, 2097341, 1048576, 4, 2097342, 1114112, 4, 2162950, 720896, 5, 2228486, 720896, 6, 2162951, 786432, 5, 2228487, 786432, 6)
+script = ExtResource("6_440yu")
+
+[node name="VisibleOnScreenEnabler2D" type="VisibleOnScreenEnabler2D" parent="TileMap"]
+position = Vector2(4356, 577)
+scale = Vector2(0.9358184, 1.5229582)
+rect = Rect2(-14, -10, 24, 20)
+
+[node name="Player" type="Node2D" parent="."]
+
+[node name="Player" parent="Player" groups=["player"] instance=ExtResource("5_785bf")]
+position = Vector2(200, 400)
+scale = Vector2(0.83223295, 1.0050043)
+
+[node name="Mobs" type="Node2D" parent="."]
+
+[node name="Skeleton" parent="Mobs" instance=ExtResource("6_4ib61")]
+position = Vector2(555, 481)
+
+[node name="CanvasLayer" type="CanvasLayer" parent="."]
+
+[node name="Label" type="Label" parent="CanvasLayer"]
+offset_left = 107.0
+offset_top = 52.0
+offset_right = 206.0
+offset_bottom = 87.0
+theme_override_fonts/font = ExtResource("11_q6xpj")
+theme_override_font_sizes/font_size = 30
+text = "HP"
+script = SubResource("GDScript_oi8p1")
+
+[node name="Label2" type="Label" parent="CanvasLayer"]
+offset_left = 105.0
+offset_top = 97.0
+offset_right = 200.0
+offset_bottom = 139.0
+theme_override_fonts/font = ExtResource("11_q6xpj")
+theme_override_font_sizes/font_size = 30
+text = "GOLD"
+script = SubResource("GDScript_sot8a")
+
+[node name="Collectibles" type="Node2D" parent="."]
+script = SubResource("GDScript_440yu")
+
+[node name="Timer" type="Timer" parent="Collectibles"]
+wait_time = 3.0
+autostart = true
+
+[node name="WorldBorder" type="StaticBody2D" parent="."]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="WorldBorder"]
+shape = SubResource("WorldBoundaryShape2D_440yu")
+
+[node name="DeathZone" type="Area2D" parent="."]
+script = ExtResource("10_785bf")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="DeathZone"]
+position = Vector2(2071, 634)
+shape = SubResource("RectangleShape2D_4ib61")
+
+[node name="Buttons" parent="." instance=ExtResource("13_k3014")]
+
+[node name="BG-2" parent="." instance=ExtResource("11_k3014")]
+
+[connection signal="screen_entered" from="TileMap/VisibleOnScreenEnabler2D" to="TileMap" method="_on_visible_on_screen_enabler_2d_screen_entered"]
+[connection signal="screen_exited" from="TileMap/VisibleOnScreenEnabler2D" to="TileMap" method="_on_visible_on_screen_enabler_2d_screen_exited"]
+[connection signal="timeout" from="Collectibles/Timer" to="Collectibles" method="_on_timer_timeout"]

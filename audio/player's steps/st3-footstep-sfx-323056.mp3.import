@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://6b2wees8a3dc"
+path="res://.godot/imported/st3-footstep-sfx-323056.mp3-73f2e2bc79699d6ae6c89da3c60fce5c.mp3str"
+
+[deps]
+
+source_file="res://audio/player's steps/st3-footstep-sfx-323056.mp3"
+dest_files=["res://.godot/imported/st3-footstep-sfx-323056.mp3-73f2e2bc79699d6ae6c89da3c60fce5c.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

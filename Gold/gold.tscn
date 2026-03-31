@@ -1,0 +1,124 @@
+[gd_scene load_steps=26 format=3 uid="uid://cg7l7p81bvd6v"]
+
+[ext_resource type="Script" uid="uid://crbmw45c5rhih" path="res://Gold/gold.gd" id="1_06u2v"]
+[ext_resource type="Texture2D" uid="uid://blfr4uucwip1r" path="res://Gold/Gold_1.png" id="1_hkeb5"]
+[ext_resource type="Texture2D" uid="uid://dvhcpm3k8k3nm" path="res://Gold/Gold_2.png" id="2_06u2v"]
+[ext_resource type="Texture2D" uid="uid://mlw5quqr4v4t" path="res://Gold/Gold_3.png" id="3_uueng"]
+[ext_resource type="Texture2D" uid="uid://bils1esta3p5y" path="res://Gold/Gold_4.png" id="4_ivbio"]
+[ext_resource type="Texture2D" uid="uid://dasqf2q5w7tqu" path="res://Gold/Gold_5.png" id="5_hsvlg"]
+[ext_resource type="Texture2D" uid="uid://d1bjjgcb3x3qo" path="res://Gold/Gold_6.png" id="6_a6nvg"]
+[ext_resource type="Texture2D" uid="uid://djinllyupv88e" path="res://Gold/Gold_7.png" id="7_8l2nd"]
+[ext_resource type="Texture2D" uid="uid://cevhckrnol215" path="res://Gold/Gold_8.png" id="8_k1jdr"]
+[ext_resource type="Texture2D" uid="uid://ctime2loe0pwf" path="res://Gold/Gold_9.png" id="9_8wcyh"]
+[ext_resource type="Texture2D" uid="uid://djvqoyrfttmsa" path="res://Gold/Gold_10.png" id="10_ud7t4"]
+[ext_resource type="AudioStream" uid="uid://y7u3iiwd5lll" path="res://audio/goldsound/money-bag-82960.mp3" id="12_uueng"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_qxgoc"]
+atlas = ExtResource("1_hkeb5")
+region = Rect2(0, 0, 563, 564)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_147pe"]
+atlas = ExtResource("2_06u2v")
+region = Rect2(0, 0, 559, 564)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_2vuns"]
+atlas = ExtResource("3_uueng")
+region = Rect2(0, 0, 504, 564)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_8kh0o"]
+atlas = ExtResource("4_ivbio")
+region = Rect2(0, 0, 428, 565)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_l6te4"]
+atlas = ExtResource("4_ivbio")
+region = Rect2(0, 0, 428, 565)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_nnj14"]
+atlas = ExtResource("5_hsvlg")
+region = Rect2(0, 0, 262, 564)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_8utag"]
+atlas = ExtResource("6_a6nvg")
+region = Rect2(0, 0, 108, 564)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_nmx6y"]
+atlas = ExtResource("7_8l2nd")
+region = Rect2(0, 0, 262, 564)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_1e8lf"]
+atlas = ExtResource("8_k1jdr")
+region = Rect2(0, 0, 428, 565)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_i2mge"]
+atlas = ExtResource("9_8wcyh")
+region = Rect2(0, 0, 503, 564)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_pmnqv"]
+atlas = ExtResource("10_ud7t4")
+region = Rect2(0, 0, 559, 564)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_45ef7"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_qxgoc")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_147pe")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_2vuns")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_8kh0o")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_l6te4")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_nnj14")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_8utag")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_nmx6y")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_1e8lf")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_i2mge")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_pmnqv")
+}],
+"loop": true,
+"name": &"idle",
+"speed": 10.0
+}]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_kn5ft"]
+
+[node name="Gold" type="Area2D"]
+collision_layer = 3
+collision_mask = 3
+script = ExtResource("1_06u2v")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="."]
+position = Vector2(1, -60)
+scale = Vector2(0.037572637, 0.034508012)
+sprite_frames = SubResource("SpriteFrames_45ef7")
+animation = &"idle"
+autoplay = "idle"
+frame = 7
+frame_progress = 0.80397815
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+position = Vector2(0, -60)
+shape = SubResource("CircleShape2D_kn5ft")
+
+[node name="AudioStreamPlayer2D" type="AudioStreamPlayer2D" parent="."]
+stream = ExtResource("12_uueng")
+
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]

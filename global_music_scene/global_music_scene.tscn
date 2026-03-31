@@ -1,0 +1,10 @@
+[gd_scene load_steps=2 format=3 uid="uid://b3v72wdb3oa3l"]
+
+[ext_resource type="AudioStream" uid="uid://x5uq6hqk08vs" path="res://audio/backgroudmusic/medieval-horizon-eternal-meadow-405884.mp3" id="1_es3k5"]
+
+[node name="GlobalMusicScene" type="Node2D"]
+
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="."]
+stream = ExtResource("1_es3k5")
+volume_db = -15.0
+autoplay = true

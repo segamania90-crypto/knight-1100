@@ -1,0 +1,40 @@
+[gd_scene load_steps=3 format=3 uid="uid://bbl6j2t04ux2u"]
+
+[ext_resource type="Script" uid="uid://dweeibhvvika8" path="res://menu/menu.gd" id="1_j0t7f"]
+[ext_resource type="PackedScene" uid="uid://clbusery7c53e" path="res://bg-1/bg_1.tscn" id="2_g18jx"]
+
+[node name="Menu" type="Node2D"]
+script = ExtResource("1_j0t7f")
+
+[node name="BG-1" parent="." instance=ExtResource("2_g18jx")]
+
+[node name="Buttons" type="CanvasLayer" parent="."]
+
+[node name="VBoxContainer" type="VBoxContainer" parent="Buttons"]
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -213.0
+offset_top = -124.0
+offset_right = 237.0
+offset_bottom = 124.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/separation = 100
+
+[node name="PLAY" type="Button" parent="Buttons/VBoxContainer"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.5857566, 0.95629877, 0.8966946, 1)
+theme_override_font_sizes/font_size = 70
+text = "PLAY"
+
+[node name="EXIT" type="Button" parent="Buttons/VBoxContainer"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.5857566, 0.95629877, 0.8966946, 1)
+theme_override_font_sizes/font_size = 70
+text = "EXIT"
+
+[connection signal="pressed" from="Buttons/VBoxContainer/PLAY" to="." method="_on_play_pressed"]
+[connection signal="pressed" from="Buttons/VBoxContainer/EXIT" to="." method="_on_exit_pressed"]

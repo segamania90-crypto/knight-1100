@@ -1,0 +1,206 @@
+[gd_scene load_steps=28 format=3 uid="uid://cxh8lkfv2t7nm"]
+
+[ext_resource type="Texture2D" uid="uid://bygfip16i07tp" path="res://mobs/skeleton/Death.png" id="1_dbyue"]
+[ext_resource type="Script" uid="uid://clsw75jh2mhwb" path="res://mobs/skeleton/skeleton.gd" id="1_mdcvu"]
+[ext_resource type="Texture2D" uid="uid://babrewh01iie7" path="res://mobs/skeleton/Take Hit.png" id="2_mdcvu"]
+[ext_resource type="Texture2D" uid="uid://dfxlsegf04crs" path="res://mobs/skeleton/Idle.png" id="3_gyokf"]
+[ext_resource type="Texture2D" uid="uid://wm3s3uoyoc73" path="res://mobs/skeleton/Walk.png" id="4_dy5lw"]
+[ext_resource type="AudioStream" uid="uid://bc44itckramcr" path="res://audio/death skeleton/bone-break-10-218514.mp3" id="6_gyokf"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_dbyue"]
+atlas = ExtResource("1_dbyue")
+region = Rect2(0, 0, 150, 150)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_mdcvu"]
+atlas = ExtResource("2_mdcvu")
+region = Rect2(150, 0, 150, 150)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_gyokf"]
+atlas = ExtResource("2_mdcvu")
+region = Rect2(0, 0, 150, 150)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_dy5lw"]
+atlas = ExtResource("1_dbyue")
+region = Rect2(150, 0, 150, 150)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_fo0bg"]
+atlas = ExtResource("1_dbyue")
+region = Rect2(300, 0, 150, 150)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_2hle8"]
+atlas = ExtResource("1_dbyue")
+region = Rect2(450, 0, 150, 150)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_g6v6w"]
+atlas = ExtResource("3_gyokf")
+region = Rect2(0, 0, 150, 150)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_8myvv"]
+atlas = ExtResource("3_gyokf")
+region = Rect2(150, 0, 150, 150)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_f8ksr"]
+atlas = ExtResource("3_gyokf")
+region = Rect2(300, 0, 150, 150)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_4jv0t"]
+atlas = ExtResource("3_gyokf")
+region = Rect2(450, 0, 150, 150)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_a13l2"]
+atlas = ExtResource("4_dy5lw")
+region = Rect2(0, 0, 150, 150)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_215g8"]
+atlas = ExtResource("4_dy5lw")
+region = Rect2(150, 0, 150, 150)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_e5m4a"]
+atlas = ExtResource("4_dy5lw")
+region = Rect2(300, 0, 150, 150)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_srpm2"]
+atlas = ExtResource("4_dy5lw")
+region = Rect2(450, 0, 150, 150)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_wfwh5"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_dbyue")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_mdcvu")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_gyokf")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_dy5lw")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_fo0bg")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_2hle8")
+}],
+"loop": false,
+"name": &"death",
+"speed": 15.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_g6v6w")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_8myvv")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_f8ksr")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_4jv0t")
+}],
+"loop": true,
+"name": &"idle",
+"speed": 10.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_a13l2")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_215g8")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_e5m4a")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_srpm2")
+}],
+"loop": true,
+"name": &"run",
+"speed": 10.0
+}]
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_tb103"]
+height = 36.0
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_mdcvu"]
+radius = 296.00674
+
+[sub_resource type="GDScript" id="GDScript_mdcvu"]
+script/source = "extends Area2D
+
+func _on_body_entered(body):
+	if body.name == \"Player\":  # или проверка по группе: body.is_in_group(\"player\")
+		# Проверяем, что игрок падает сверху
+		if body.velocity.y > 0:  # игрок движется вниз
+			# Убиваем скелета БЕЗ урона игроку
+			get_parent().die()  # вызываем функцию смерти у скелета
+			
+			# Подбрасываем игрока вверх (опционально)
+			body.velocity.y = -300
+"
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_mdcvu"]
+size = Vector2(23, 6)
+
+[sub_resource type="GDScript" id="GDScript_gyokf"]
+script/source = "extends Area2D
+
+var damage = 50  # урон от меча
+
+func _on_area_entered(area):
+	# Проверяем, что попали в скелета
+	if area.is_in_group(\"enemy\") or area.name == \"Skeleton\":
+		var enemy = area.get_parent()
+		if enemy.has_method(\"take_damage\"):
+			enemy.take_damage(damage)
+"
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_gyokf"]
+radius = 33.54102
+
+[node name="Skeleton" type="CharacterBody2D"]
+collision_layer = 2
+script = ExtResource("1_mdcvu")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="."]
+position = Vector2(-2.7499974, 2.2500014)
+scale = Vector2(0.7966667, 1.0166667)
+sprite_frames = SubResource("SpriteFrames_wfwh5")
+animation = &"death"
+autoplay = "idle"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+shape = SubResource("CapsuleShape2D_tb103")
+
+[node name="Detector" type="Area2D" parent="."]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Detector"]
+shape = SubResource("CircleShape2D_mdcvu")
+
+[node name="Death" type="Area2D" parent="."]
+script = SubResource("GDScript_mdcvu")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Death"]
+position = Vector2(-4, -21)
+shape = SubResource("RectangleShape2D_mdcvu")
+
+[node name="Death2" type="Area2D" parent="."]
+collision_layer = 2
+script = SubResource("GDScript_gyokf")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Death2"]
+position = Vector2(2, 4)
+shape = SubResource("CircleShape2D_gyokf")
+
+[node name="DeathSound" type="AudioStreamPlayer2D" parent="."]
+stream = ExtResource("6_gyokf")
+volume_db = -5.0
+
+[connection signal="body_entered" from="Detector" to="." method="_on_detector_body_entered"]
+[connection signal="body_exited" from="Detector" to="." method="_on_detector_body_exited"]
+[connection signal="body_entered" from="Death" to="." method="_on_death_body_entered"]
+[connection signal="body_entered" from="Death2" to="." method="_on_death_2_body_entered"]
